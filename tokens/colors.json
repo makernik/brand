@@ -1,13 +1,18 @@
 {
   "brand": "MakerNik",
-  "version": "1.0",
+  "version": "1.1",
+  "theme": "light",
   "colors": [
     {
       "name": "Ink navy",
       "slug": "ink-navy",
       "css_variable": "--makernik-ink-navy",
       "hex": "#192A3A",
-      "rgb": [25, 42, 58],
+      "rgb": [
+        25,
+        42,
+        58
+      ],
       "role": "Primary. Default colour of the mark and wordmark; background of reversed versions, favicon and app icons."
     },
     {
@@ -15,7 +20,11 @@
       "slug": "copper",
       "css_variable": "--makernik-copper",
       "hex": "#9B6347",
-      "rgb": [155, 99, 71],
+      "rgb": [
+        155,
+        99,
+        71
+      ],
       "role": "Accent only. Used for the mark in one approved variant (horizontal-copper-mark-on-ivory); never the default."
     },
     {
@@ -23,7 +32,11 @@
       "slug": "warm-ivory",
       "css_variable": "--makernik-warm-ivory",
       "hex": "#E9E4DA",
-      "rgb": [233, 228, 218],
+      "rgb": [
+        233,
+        228,
+        218
+      ],
       "role": "Light background and reversed foreground (ivory mark and wordmark on navy)."
     },
     {
@@ -31,8 +44,986 @@
       "slug": "graphite",
       "css_variable": "--makernik-graphite",
       "hex": "#41464A",
-      "rgb": [65, 70, 74],
+      "rgb": [
+        65,
+        70,
+        74
+      ],
       "role": "One-colour neutral for secondary or subdued use."
     }
-  ]
+  ],
+  "note": "Light theme only. Nik decided no dark mode at launch; a dark draft from round S1 exists outside this repository for later.",
+  "core_colors": [
+    {
+      "name": "Ink navy",
+      "slug": "ink-navy",
+      "css_variable": "--makernik-ink-navy",
+      "hex": "#192A3A",
+      "rgb": [
+        25,
+        42,
+        58
+      ],
+      "role": "Primary. Default colour of the mark and wordmark; background of reversed versions, favicon and app icons."
+    },
+    {
+      "name": "Copper",
+      "slug": "copper",
+      "css_variable": "--makernik-copper",
+      "hex": "#9B6347",
+      "rgb": [
+        155,
+        99,
+        71
+      ],
+      "role": "Accent only. Used for the mark in one approved variant (horizontal-copper-mark-on-ivory); never the default."
+    },
+    {
+      "name": "Warm ivory",
+      "slug": "warm-ivory",
+      "css_variable": "--makernik-warm-ivory",
+      "hex": "#E9E4DA",
+      "rgb": [
+        233,
+        228,
+        218
+      ],
+      "role": "Light background and reversed foreground (ivory mark and wordmark on navy)."
+    },
+    {
+      "name": "Graphite",
+      "slug": "graphite",
+      "css_variable": "--makernik-graphite",
+      "hex": "#41464A",
+      "rgb": [
+        65,
+        70,
+        74
+      ],
+      "role": "One-colour neutral for secondary or subdued use."
+    }
+  ],
+  "supporting_colors": [
+    {
+      "name": "copper-text",
+      "group": "copper",
+      "css_variable": "--makernik-copper-text",
+      "hex": "#885236",
+      "rgb": [
+        136,
+        82,
+        54
+      ],
+      "tier": "supporting",
+      "role": "Links and small copper-coloured text on ivory, paper or band (AA)."
+    },
+    {
+      "name": "copper-light",
+      "group": "copper",
+      "css_variable": "--makernik-copper-light",
+      "hex": "#C5896C",
+      "rgb": [
+        197,
+        137,
+        108
+      ],
+      "tier": "supporting",
+      "role": "Copper accent on navy grounds only, e.g. the copper mark of the reversed seal (5.00:1 on navy). Never on ivory."
+    },
+    {
+      "name": "copper-tint",
+      "group": "copper",
+      "css_variable": "--makernik-copper-tint",
+      "hex": "#D8C8BA",
+      "rgb": [
+        216,
+        200,
+        186
+      ],
+      "tier": "supporting",
+      "role": "Pale copper wash for highlights and selection backgrounds; decorative only."
+    },
+    {
+      "name": "bg",
+      "group": "surface",
+      "css_variable": "--makernik-surface-bg",
+      "hex": "#E9E4DA",
+      "rgb": [
+        233,
+        228,
+        218
+      ],
+      "tier": "supporting",
+      "role": "Page background (warm ivory, core)."
+    },
+    {
+      "name": "raised",
+      "group": "surface",
+      "css_variable": "--makernik-surface-raised",
+      "hex": "#F3F0EA",
+      "rgb": [
+        243,
+        240,
+        234
+      ],
+      "tier": "supporting",
+      "role": "Cards, panels, MazeMaker field (paper)."
+    },
+    {
+      "name": "band",
+      "group": "surface",
+      "css_variable": "--makernik-surface-band",
+      "hex": "#DFD9CE",
+      "rgb": [
+        223,
+        217,
+        206
+      ],
+      "tier": "supporting",
+      "role": "Section bands, secondary-button hover (stone)."
+    },
+    {
+      "name": "band-strong",
+      "group": "surface",
+      "css_variable": "--makernik-surface-band-strong",
+      "hex": "#D4CDC0",
+      "rgb": [
+        212,
+        205,
+        192
+      ],
+      "tier": "supporting",
+      "role": "Secondary-button pressed, disabled primary fill (stone strong)."
+    },
+    {
+      "name": "hairline",
+      "group": "surface",
+      "css_variable": "--makernik-surface-hairline",
+      "hex": "#D0CEC7",
+      "rgb": [
+        208,
+        206,
+        199
+      ],
+      "tier": "supporting",
+      "role": "Decorative dividers and header rule; not a control edge."
+    },
+    {
+      "name": "border-control",
+      "group": "surface",
+      "css_variable": "--makernik-surface-border-control",
+      "hex": "#6E7276",
+      "rgb": [
+        110,
+        114,
+        118
+      ],
+      "tier": "supporting",
+      "role": "Input and control outlines (3:1 non-text)."
+    },
+    {
+      "name": "border-disabled",
+      "group": "surface",
+      "css_variable": "--makernik-surface-border-disabled",
+      "hex": "#A9A7A1",
+      "rgb": [
+        169,
+        167,
+        161
+      ],
+      "tier": "supporting",
+      "role": "Disabled secondary-button border; decorative."
+    },
+    {
+      "name": "primary",
+      "group": "text",
+      "css_variable": "--makernik-text-primary",
+      "hex": "#192A3A",
+      "rgb": [
+        25,
+        42,
+        58
+      ],
+      "tier": "supporting",
+      "role": "Body text and headings (ink navy, core)."
+    },
+    {
+      "name": "secondary",
+      "group": "text",
+      "css_variable": "--makernik-text-secondary",
+      "hex": "#41464A",
+      "rgb": [
+        65,
+        70,
+        74
+      ],
+      "tier": "supporting",
+      "role": "Secondary text (graphite, core)."
+    },
+    {
+      "name": "tertiary",
+      "group": "text",
+      "css_variable": "--makernik-text-tertiary",
+      "hex": "#5F6468",
+      "rgb": [
+        95,
+        100,
+        104
+      ],
+      "tier": "supporting",
+      "role": "Meta text, placeholders (AA on ivory)."
+    },
+    {
+      "name": "on-navy",
+      "group": "text",
+      "css_variable": "--makernik-text-on-navy",
+      "hex": "#E9E4DA",
+      "rgb": [
+        233,
+        228,
+        218
+      ],
+      "tier": "supporting",
+      "role": "Text on navy fills, e.g. primary-button label."
+    },
+    {
+      "name": "fill",
+      "group": "button-primary",
+      "css_variable": "--makernik-button-primary-fill",
+      "hex": "#192A3A",
+      "rgb": [
+        25,
+        42,
+        58
+      ],
+      "tier": "supporting",
+      "role": "Default fill."
+    },
+    {
+      "name": "label",
+      "group": "button-primary",
+      "css_variable": "--makernik-button-primary-label",
+      "hex": "#E9E4DA",
+      "rgb": [
+        233,
+        228,
+        218
+      ],
+      "tier": "supporting",
+      "role": "Default label."
+    },
+    {
+      "name": "hover",
+      "group": "button-primary",
+      "css_variable": "--makernik-button-primary-hover",
+      "hex": "#263748",
+      "rgb": [
+        38,
+        55,
+        72
+      ],
+      "tier": "supporting",
+      "role": "Hover fill."
+    },
+    {
+      "name": "pressed",
+      "group": "button-primary",
+      "css_variable": "--makernik-button-primary-pressed",
+      "hex": "#0B1C2B",
+      "rgb": [
+        11,
+        28,
+        43
+      ],
+      "tier": "supporting",
+      "role": "Pressed fill."
+    },
+    {
+      "name": "focus-ring",
+      "group": "button-primary",
+      "css_variable": "--makernik-button-primary-focus-ring",
+      "hex": "#9B6347",
+      "rgb": [
+        155,
+        99,
+        71
+      ],
+      "tier": "supporting",
+      "role": "Focus ring: 2 px, 2 px offset from the button."
+    },
+    {
+      "name": "disabled-fill",
+      "group": "button-primary",
+      "css_variable": "--makernik-button-primary-disabled-fill",
+      "hex": "#D4CDC0",
+      "rgb": [
+        212,
+        205,
+        192
+      ],
+      "tier": "supporting",
+      "role": "Disabled fill."
+    },
+    {
+      "name": "disabled-label",
+      "group": "button-primary",
+      "css_variable": "--makernik-button-primary-disabled-label",
+      "hex": "#6E7276",
+      "rgb": [
+        110,
+        114,
+        118
+      ],
+      "tier": "supporting",
+      "role": "Disabled label."
+    },
+    {
+      "name": "border",
+      "group": "button-secondary",
+      "css_variable": "--makernik-button-secondary-border",
+      "hex": "#192A3A",
+      "rgb": [
+        25,
+        42,
+        58
+      ],
+      "tier": "supporting",
+      "role": "2 px navy border."
+    },
+    {
+      "name": "label",
+      "group": "button-secondary",
+      "css_variable": "--makernik-button-secondary-label",
+      "hex": "#192A3A",
+      "rgb": [
+        25,
+        42,
+        58
+      ],
+      "tier": "supporting",
+      "role": "Navy label; fill transparent."
+    },
+    {
+      "name": "hover",
+      "group": "button-secondary",
+      "css_variable": "--makernik-button-secondary-hover",
+      "hex": "#DFD9CE",
+      "rgb": [
+        223,
+        217,
+        206
+      ],
+      "tier": "supporting",
+      "role": "Hover fill."
+    },
+    {
+      "name": "pressed",
+      "group": "button-secondary",
+      "css_variable": "--makernik-button-secondary-pressed",
+      "hex": "#D4CDC0",
+      "rgb": [
+        212,
+        205,
+        192
+      ],
+      "tier": "supporting",
+      "role": "Pressed fill."
+    },
+    {
+      "name": "focus-ring",
+      "group": "button-secondary",
+      "css_variable": "--makernik-button-secondary-focus-ring",
+      "hex": "#9B6347",
+      "rgb": [
+        155,
+        99,
+        71
+      ],
+      "tier": "supporting",
+      "role": "Focus ring: 2 px, 2 px offset."
+    },
+    {
+      "name": "disabled-border",
+      "group": "button-secondary",
+      "css_variable": "--makernik-button-secondary-disabled-border",
+      "hex": "#A9A7A1",
+      "rgb": [
+        169,
+        167,
+        161
+      ],
+      "tier": "supporting",
+      "role": "Disabled border."
+    },
+    {
+      "name": "disabled-label",
+      "group": "button-secondary",
+      "css_variable": "--makernik-button-secondary-disabled-label",
+      "hex": "#6E7276",
+      "rgb": [
+        110,
+        114,
+        118
+      ],
+      "tier": "supporting",
+      "role": "Disabled label."
+    },
+    {
+      "name": "text",
+      "group": "link",
+      "css_variable": "--makernik-link-text",
+      "hex": "#885236",
+      "rgb": [
+        136,
+        82,
+        54
+      ],
+      "tier": "supporting",
+      "role": "Link text."
+    },
+    {
+      "name": "underline",
+      "group": "link",
+      "css_variable": "--makernik-link-underline",
+      "hex": "#9B6347",
+      "rgb": [
+        155,
+        99,
+        71
+      ],
+      "tier": "supporting",
+      "role": "1 px flat-copper underline."
+    },
+    {
+      "name": "hover-text",
+      "group": "link",
+      "css_variable": "--makernik-link-hover-text",
+      "hex": "#192A3A",
+      "rgb": [
+        25,
+        42,
+        58
+      ],
+      "tier": "supporting",
+      "role": "Hover: navy text."
+    },
+    {
+      "name": "hover-underline",
+      "group": "link",
+      "css_variable": "--makernik-link-hover-underline",
+      "hex": "#192A3A",
+      "rgb": [
+        25,
+        42,
+        58
+      ],
+      "tier": "supporting",
+      "role": "Hover: 2 px navy underline."
+    },
+    {
+      "name": "pressed",
+      "group": "link",
+      "css_variable": "--makernik-link-pressed",
+      "hex": "#0B1C2B",
+      "rgb": [
+        11,
+        28,
+        43
+      ],
+      "tier": "supporting",
+      "role": "Pressed text."
+    },
+    {
+      "name": "focus-ring",
+      "group": "link",
+      "css_variable": "--makernik-link-focus-ring",
+      "hex": "#9B6347",
+      "rgb": [
+        155,
+        99,
+        71
+      ],
+      "tier": "supporting",
+      "role": "Focus ring: 2 px, 2 px offset."
+    },
+    {
+      "name": "ring",
+      "group": "focus",
+      "css_variable": "--makernik-focus-ring",
+      "hex": "#9B6347",
+      "rgb": [
+        155,
+        99,
+        71
+      ],
+      "tier": "supporting",
+      "role": "Focus ring for all controls: 2 px, 2 px offset (3:1 on ivory)."
+    },
+    {
+      "name": "error",
+      "group": "status",
+      "css_variable": "--makernik-status-error",
+      "hex": "#A3342A",
+      "rgb": [
+        163,
+        52,
+        42
+      ],
+      "tier": "supporting",
+      "role": "Error text and icons (brick). Replaces MazeMaker red #B91C1C."
+    },
+    {
+      "name": "success",
+      "group": "status",
+      "css_variable": "--makernik-status-success",
+      "hex": "#2E6A57",
+      "rgb": [
+        46,
+        106,
+        87
+      ],
+      "tier": "supporting",
+      "role": "Success text and icons (verdigris)."
+    },
+    {
+      "name": "warning",
+      "group": "status",
+      "css_variable": "--makernik-status-warning",
+      "hex": "#7A5A12",
+      "rgb": [
+        122,
+        90,
+        18
+      ],
+      "tier": "supporting",
+      "role": "Warning text and icons (ochre)."
+    },
+    {
+      "name": "info",
+      "group": "status",
+      "css_variable": "--makernik-status-info",
+      "hex": "#2F5FA7",
+      "rgb": [
+        47,
+        95,
+        167
+      ],
+      "tier": "supporting",
+      "role": "Info text and icons (lapis)."
+    },
+    {
+      "name": "field",
+      "group": "maze",
+      "css_variable": "--makernik-maze-field",
+      "hex": "#F3F0EA",
+      "rgb": [
+        243,
+        240,
+        234
+      ],
+      "tier": "supporting",
+      "role": "MazeMaker board background (paper)."
+    },
+    {
+      "name": "grid-line",
+      "group": "maze",
+      "css_variable": "--makernik-maze-grid-line",
+      "hex": "#D9D8D5",
+      "rgb": [
+        217,
+        216,
+        213
+      ],
+      "tier": "supporting",
+      "role": "MazeMaker grid lines; decorative."
+    },
+    {
+      "name": "wall",
+      "group": "maze",
+      "css_variable": "--makernik-maze-wall",
+      "hex": "#192A3A",
+      "rgb": [
+        25,
+        42,
+        58
+      ],
+      "tier": "supporting",
+      "role": "Maze walls."
+    },
+    {
+      "name": "start-exit",
+      "group": "maze",
+      "css_variable": "--makernik-maze-start-exit",
+      "hex": "#9B6347",
+      "rgb": [
+        155,
+        99,
+        71
+      ],
+      "tier": "supporting",
+      "role": "Start and exit markers (flat copper, 3:1 non-text on the field)."
+    },
+    {
+      "name": "play-ink",
+      "group": "maze",
+      "css_variable": "--makernik-maze-play-ink",
+      "hex": "#2F5FA7",
+      "rgb": [
+        47,
+        95,
+        167
+      ],
+      "tier": "supporting",
+      "role": "Player path / ink (lapis). Replaces MazeMaker blue #2563EB (4.08:1, fails AA for text)."
+    },
+    {
+      "name": "error",
+      "group": "maze",
+      "css_variable": "--makernik-maze-error",
+      "hex": "#A3342A",
+      "rgb": [
+        163,
+        52,
+        42
+      ],
+      "tier": "supporting",
+      "role": "Wall hit / error."
+    },
+    {
+      "name": "solved",
+      "group": "maze",
+      "css_variable": "--makernik-maze-solved",
+      "hex": "#2E6A57",
+      "rgb": [
+        46,
+        106,
+        87
+      ],
+      "tier": "supporting",
+      "role": "Solved."
+    }
+  ],
+  "contrast_pairs": [
+    {
+      "fg": "#192A3A",
+      "bg": "#E9E4DA",
+      "use": "body text on ivory",
+      "ratio": 11.56,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#192A3A",
+      "bg": "#F3F0EA",
+      "use": "body text on card",
+      "ratio": 12.88,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#192A3A",
+      "bg": "#DFD9CE",
+      "use": "body text on band",
+      "ratio": 10.43,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#41464A",
+      "bg": "#E9E4DA",
+      "use": "secondary text on ivory",
+      "ratio": 7.53,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#41464A",
+      "bg": "#DFD9CE",
+      "use": "secondary text on band",
+      "ratio": 6.8,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#5F6468",
+      "bg": "#E9E4DA",
+      "use": "tertiary (meta) text on ivory",
+      "ratio": 4.72,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#885236",
+      "bg": "#E9E4DA",
+      "use": "copper-text links on ivory",
+      "ratio": 5.01,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#885236",
+      "bg": "#F3F0EA",
+      "use": "copper-text on card",
+      "ratio": 5.58,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#885236",
+      "bg": "#DFD9CE",
+      "use": "copper-text on band",
+      "ratio": 4.52,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#9B6347",
+      "bg": "#E9E4DA",
+      "use": "flat copper non-text (large text, icons, focus ring, underline) on ivory",
+      "ratio": 3.88,
+      "need": 3.0,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#9B6347",
+      "bg": "#F3F0EA",
+      "use": "flat copper non-text on card",
+      "ratio": 4.32,
+      "need": 3.0,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#9B6347",
+      "bg": "#DFD9CE",
+      "use": "flat copper non-text on band",
+      "ratio": 3.5,
+      "need": 3.0,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#9B6347",
+      "bg": "#E9E4DA",
+      "use": "flat copper as normal text (not allowed)",
+      "ratio": 3.88,
+      "need": 4.5,
+      "passes": false,
+      "allowed": false
+    },
+    {
+      "fg": "#9B6347",
+      "bg": "#192A3A",
+      "use": "flat copper on navy (not allowed)",
+      "ratio": 2.98,
+      "need": 3.0,
+      "passes": false,
+      "allowed": false
+    },
+    {
+      "fg": "#C5896C",
+      "bg": "#192A3A",
+      "use": "copper-light accent on navy",
+      "ratio": 5.0,
+      "need": 3.0,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#E9E4DA",
+      "bg": "#192A3A",
+      "use": "primary button label",
+      "ratio": 11.56,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#E9E4DA",
+      "bg": "#263748",
+      "use": "primary button hover label",
+      "ratio": 9.62,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#E9E4DA",
+      "bg": "#0B1C2B",
+      "use": "primary button pressed label",
+      "ratio": 13.64,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#192A3A",
+      "bg": "#DFD9CE",
+      "use": "secondary button hover label",
+      "ratio": 10.43,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#192A3A",
+      "bg": "#D4CDC0",
+      "use": "secondary button pressed label",
+      "ratio": 9.27,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#6E7276",
+      "bg": "#E9E4DA",
+      "use": "input border / control outline on ivory",
+      "ratio": 3.83,
+      "need": 3.0,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#6E7276",
+      "bg": "#F3F0EA",
+      "use": "input border on card",
+      "ratio": 4.26,
+      "need": 3.0,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#A3342A",
+      "bg": "#E9E4DA",
+      "use": "error text on ivory",
+      "ratio": 5.38,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#A3342A",
+      "bg": "#F3F0EA",
+      "use": "error text on card",
+      "ratio": 5.99,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#2E6A57",
+      "bg": "#E9E4DA",
+      "use": "success text on ivory",
+      "ratio": 5.0,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#2E6A57",
+      "bg": "#F3F0EA",
+      "use": "success text on card",
+      "ratio": 5.57,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#7A5A12",
+      "bg": "#E9E4DA",
+      "use": "warning text on ivory",
+      "ratio": 5.02,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#7A5A12",
+      "bg": "#F3F0EA",
+      "use": "warning text on card",
+      "ratio": 5.6,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#2F5FA7",
+      "bg": "#E9E4DA",
+      "use": "info text on ivory",
+      "ratio": 5.0,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#2F5FA7",
+      "bg": "#F3F0EA",
+      "use": "info text on card",
+      "ratio": 5.57,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#B91C1C",
+      "bg": "#E9E4DA",
+      "use": "MazeMaker red today (replaced by brick)",
+      "ratio": 5.11,
+      "need": 4.5,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#2563EB",
+      "bg": "#E9E4DA",
+      "use": "MazeMaker blue today (replaced by lapis; fails AA for text)",
+      "ratio": 4.08,
+      "need": 4.5,
+      "passes": false,
+      "allowed": true
+    },
+    {
+      "fg": "#192A3A",
+      "bg": "#F3F0EA",
+      "use": "maze walls on field",
+      "ratio": 12.88,
+      "need": 3.0,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#9B6347",
+      "bg": "#F3F0EA",
+      "use": "maze start/exit on field",
+      "ratio": 4.32,
+      "need": 3.0,
+      "passes": true,
+      "allowed": true
+    },
+    {
+      "fg": "#2F5FA7",
+      "bg": "#F3F0EA",
+      "use": "play ink on field",
+      "ratio": 5.57,
+      "need": 3.0,
+      "passes": true,
+      "allowed": true
+    }
+  ],
+  "rules": {
+    "copper-flat": "Non-text accents, underlines, focus rings (2 px, 2 px offset), icons at 16 px or larger, and large text only (24 px regular or 19 px bold and up). Never body or link text, never on navy (2.98:1).",
+    "copper-text": "Links and small copper text on ivory, paper or band.",
+    "copper-light": "Copper accent on navy grounds only.",
+    "metallic-copper": "Foil or metallic ink is a physical material, not a hex value. Compare against a physical swatch (Pantone 876 C is a starting reference)."
+  }
 }

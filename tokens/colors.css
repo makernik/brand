@@ -1,7 +1,65 @@
-/* MakerNik brand colours, v1.0 */
+/* MakerNik colour tokens, v1.1 (identity system). Light theme only.
+   Core = the four locked v1.0 brand colours. Supporting = UI colours locked in v1.1.
+   Contrast ratios: colors.json (contrast_pairs). */
 :root {
-  --makernik-ink-navy: #192A3A;   /* primary */
-  --makernik-copper: #9B6347;     /* accent only */
-  --makernik-warm-ivory: #E9E4DA; /* light background / reversed foreground */
-  --makernik-graphite: #41464A;   /* one-colour neutral */
+  /* core brand colours (locked v1.0) */
+  --makernik-ink-navy: #192A3A;
+  --makernik-copper: #9B6347;
+  --makernik-warm-ivory: #E9E4DA;
+  --makernik-graphite: #41464A;
+  /* supporting: copper */
+  --makernik-copper-text: #885236;
+  --makernik-copper-light: #C5896C;
+  --makernik-copper-tint: #D8C8BA;
+  /* supporting: surface */
+  --makernik-surface-bg: #E9E4DA;
+  --makernik-surface-raised: #F3F0EA;
+  --makernik-surface-band: #DFD9CE;
+  --makernik-surface-band-strong: #D4CDC0;
+  --makernik-surface-hairline: #D0CEC7;
+  --makernik-surface-border-control: #6E7276;
+  --makernik-surface-border-disabled: #A9A7A1;
+  /* supporting: text */
+  --makernik-text-primary: #192A3A;
+  --makernik-text-secondary: #41464A;
+  --makernik-text-tertiary: #5F6468;
+  --makernik-text-on-navy: #E9E4DA;
+  /* supporting: button-primary */
+  --makernik-button-primary-fill: #192A3A;
+  --makernik-button-primary-label: #E9E4DA;
+  --makernik-button-primary-hover: #263748;
+  --makernik-button-primary-pressed: #0B1C2B;
+  --makernik-button-primary-focus-ring: #9B6347;
+  --makernik-button-primary-disabled-fill: #D4CDC0;
+  --makernik-button-primary-disabled-label: #6E7276;
+  /* supporting: button-secondary */
+  --makernik-button-secondary-border: #192A3A;
+  --makernik-button-secondary-label: #192A3A;
+  --makernik-button-secondary-hover: #DFD9CE;
+  --makernik-button-secondary-pressed: #D4CDC0;
+  --makernik-button-secondary-focus-ring: #9B6347;
+  --makernik-button-secondary-disabled-border: #A9A7A1;
+  --makernik-button-secondary-disabled-label: #6E7276;
+  /* supporting: link */
+  --makernik-link-text: #885236;
+  --makernik-link-underline: #9B6347;
+  --makernik-link-hover-text: #192A3A;
+  --makernik-link-hover-underline: #192A3A;
+  --makernik-link-pressed: #0B1C2B;
+  --makernik-link-focus-ring: #9B6347;
+  /* supporting: focus */
+  --makernik-focus-ring: #9B6347;
+  /* supporting: status */
+  --makernik-status-error: #A3342A;
+  --makernik-status-success: #2E6A57;
+  --makernik-status-warning: #7A5A12;
+  --makernik-status-info: #2F5FA7;
+  /* supporting: maze */
+  --makernik-maze-field: #F3F0EA;
+  --makernik-maze-grid-line: #D9D8D5;
+  --makernik-maze-wall: #192A3A;
+  --makernik-maze-start-exit: #9B6347;
+  --makernik-maze-play-ink: #2F5FA7;
+  --makernik-maze-error: #A3342A;
+  --makernik-maze-solved: #2E6A57;
 }

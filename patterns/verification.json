@@ -1,0 +1,274 @@
+{
+  "note": "Each tiling is an exact cover of a periodic lattice torus (every cell covered exactly once: 0 gaps, 0 overlaps) and is checked again in an 18u x 14u window (union area = sum of piece areas = window area). rectangular_tiles: the seamless rectangular SVG tile of each pattern, checked the same way (pieces counted once).",
+  "tilings": {
+    "weave-0": {
+      "cells": 72,
+      "covered": 72,
+      "gaps": 0,
+      "overlaps": 0,
+      "window_area": 252.0,
+      "union_area": 252.0,
+      "sum_area": 252.0,
+      "pieces_per_period": {
+        "M": 12
+      },
+      "torus": {
+        "A": [
+          6,
+          0
+        ],
+        "B": [
+          0,
+          6
+        ],
+        "cells": 72,
+        "area_u2": 31.1769
+      },
+      "symmetry": "p6",
+      "distinct_solutions_with_these_counts": 1,
+      "ok": true
+    },
+    "weave2-0": {
+      "cells": 216,
+      "covered": 216,
+      "gaps": 0,
+      "overlaps": 0,
+      "window_area": 252.0,
+      "union_area": 252.0,
+      "sum_area": 252.0,
+      "pieces_per_period": {
+        "M": 36
+      },
+      "torus": {
+        "A": [
+          6,
+          6
+        ],
+        "B": [
+          -6,
+          12
+        ],
+        "cells": 216,
+        "area_u2": 93.5307
+      },
+      "symmetry": "p6",
+      "distinct_solutions_with_these_counts": 1,
+      "ok": true
+    },
+    "jaali-0": {
+      "cells": 24,
+      "covered": 24,
+      "gaps": 0,
+      "overlaps": 0,
+      "window_area": 252.0,
+      "union_area": 252.0,
+      "sum_area": 252.0,
+      "pieces_per_period": {
+        "M": 3,
+        "H": 1
+      },
+      "torus": {
+        "A": [
+          2,
+          2
+        ],
+        "B": [
+          -2,
+          4
+        ],
+        "cells": 24,
+        "area_u2": 10.3923
+      },
+      "symmetry": "translations only",
+      "distinct_solutions_with_these_counts": 24,
+      "ok": true
+    },
+    "rings-0": {
+      "cells": 72,
+      "covered": 72,
+      "gaps": 0,
+      "overlaps": 0,
+      "window_area": 252.0,
+      "union_area": 252.0,
+      "sum_area": 252.0,
+      "pieces_per_period": {
+        "H": 6,
+        "M": 6
+      },
+      "torus": {
+        "A": [
+          6,
+          0
+        ],
+        "B": [
+          0,
+          6
+        ],
+        "cells": 72,
+        "area_u2": 31.1769
+      },
+      "symmetry": "p3",
+      "distinct_solutions_with_these_counts": 3,
+      "ok": true
+    },
+    "hexring-0": {
+      "cells": 126,
+      "covered": 126,
+      "gaps": 0,
+      "overlaps": 0,
+      "window_area": 252.0,
+      "union_area": 252.0,
+      "sum_area": 252.0,
+      "pieces_per_period": {
+        "H": 3,
+        "M": 18
+      },
+      "torus": {
+        "A": [
+          6,
+          3
+        ],
+        "B": [
+          -3,
+          9
+        ],
+        "cells": 126,
+        "area_u2": 54.5596
+      },
+      "symmetry": "p3",
+      "distinct_solutions_with_these_counts": 13,
+      "ok": true
+    },
+    "star-0": {
+      "cells": 72,
+      "covered": 72,
+      "gaps": 0,
+      "overlaps": 0,
+      "window_area": 252.0,
+      "union_area": 252.0,
+      "sum_area": 252.0,
+      "pieces_per_period": {
+        "R": 18,
+        "M": 6
+      },
+      "torus": {
+        "A": [
+          6,
+          0
+        ],
+        "B": [
+          0,
+          6
+        ],
+        "cells": 72,
+        "area_u2": 31.1769
+      },
+      "symmetry": "p6",
+      "distinct_solutions_with_these_counts": 10,
+      "ok": true
+    },
+    "star-1": {
+      "cells": 72,
+      "covered": 72,
+      "gaps": 0,
+      "overlaps": 0,
+      "window_area": 252.0,
+      "union_area": 252.0,
+      "sum_area": 252.0,
+      "pieces_per_period": {
+        "R": 18,
+        "M": 6
+      },
+      "torus": {
+        "A": [
+          6,
+          0
+        ],
+        "B": [
+          0,
+          6
+        ],
+        "cells": 72,
+        "area_u2": 31.1769
+      },
+      "symmetry": "p6",
+      "distinct_solutions_with_these_counts": 10,
+      "ok": true
+    },
+    "jaali-seal (3 marks + hexagon: seal emblem, story frames 5-7, OG, card, tag)": {
+      "cells": 24,
+      "covered": 24,
+      "gaps": 0,
+      "overlaps": 0,
+      "union_area": 252.0,
+      "sum_area": 252.0,
+      "window_area": 252.0,
+      "ok": true
+    }
+  },
+  "rectangular_tiles": {
+    "jaali": {
+      "tile_w_u": 6.0,
+      "tile_h_u": 3.4641,
+      "pieces_in_tile_incl_wrap": 14,
+      "tile_area": 20.78461,
+      "union_area": 20.78461,
+      "sum_area": 20.78461,
+      "ok": true
+    },
+    "jaali-rings": {
+      "tile_w_u": 21.0,
+      "tile_h_u": 36.3731,
+      "pieces_in_tile_incl_wrap": 333,
+      "tile_area": 763.834406,
+      "union_area": 763.834406,
+      "sum_area": 763.834406,
+      "ok": true
+    },
+    "jaali-knots": {
+      "tile_w_u": 6.0,
+      "tile_h_u": 10.3923,
+      "pieces_in_tile_incl_wrap": 35,
+      "tile_area": 62.353829,
+      "union_area": 62.353829,
+      "sum_area": 62.353829,
+      "ok": true
+    },
+    "star": {
+      "tile_w_u": 6.0,
+      "tile_h_u": 10.3923,
+      "pieces_in_tile_incl_wrap": 58,
+      "tile_area": 62.353829,
+      "union_area": 62.353829,
+      "sum_area": 62.353829,
+      "ok": true
+    },
+    "star-rosette": {
+      "tile_w_u": 6.0,
+      "tile_h_u": 10.3923,
+      "pieces_in_tile_incl_wrap": 56,
+      "tile_area": 62.353829,
+      "union_area": 62.353829,
+      "sum_area": 62.353829,
+      "ok": true
+    },
+    "weave": {
+      "tile_w_u": 6.0,
+      "tile_h_u": 10.3923,
+      "pieces_in_tile_incl_wrap": 32,
+      "tile_area": 62.353829,
+      "union_area": 62.353829,
+      "sum_area": 62.353829,
+      "ok": true
+    },
+    "weave-large": {
+      "tile_w_u": 18.0,
+      "tile_h_u": 10.3923,
+      "pieces_in_tile_incl_wrap": 84,
+      "tile_area": 187.061487,
+      "union_area": 187.061487,
+      "sum_area": 187.061487,
+      "ok": true
+    }
+  }
+}

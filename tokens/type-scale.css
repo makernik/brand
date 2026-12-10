@@ -1,0 +1,27 @@
+/* MakerNik type scale, v1.1. Load: Space Grotesk 500; IBM Plex Sans 400, 500; IBM Plex Sans Condensed 500; IBM Plex Mono 400.
+   Mobile sizes are the defaults; desktop sizes apply from 768 px. */
+:root {
+  --makernik-font-display: 'Space Grotesk', system-ui, sans-serif;
+  --makernik-font-text: 'IBM Plex Sans', system-ui, sans-serif;
+  --makernik-font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --makernik-font-annotation: 'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif;
+  --makernik-type-display: 500 40px/44px var(--makernik-font-display); --makernik-type-display-tracking: -0.02em;
+  --makernik-type-h1: 500 32px/38px var(--makernik-font-display); --makernik-type-h1-tracking: -0.015em;
+  --makernik-type-h2: 500 26px/32px var(--makernik-font-display); --makernik-type-h2-tracking: -0.01em;
+  --makernik-type-h3: 500 20px/26px var(--makernik-font-display); --makernik-type-h3-tracking: 0em;
+  --makernik-type-body-lg: 400 18px/28px var(--makernik-font-text); --makernik-type-body-lg-tracking: 0em;
+  --makernik-type-body: 400 16px/26px var(--makernik-font-text); --makernik-type-body-tracking: 0em;
+  --makernik-type-small: 400 14px/21px var(--makernik-font-text); --makernik-type-small-tracking: 0em;
+  --makernik-type-ui: 500 15px/20px var(--makernik-font-text); --makernik-type-ui-tracking: 0em;
+  --makernik-type-label: 400 13px/18px var(--makernik-font-mono); --makernik-type-label-tracking: 0.02em;
+  --makernik-type-caption: 400 12px/16px var(--makernik-font-mono); --makernik-type-caption-tracking: 0.02em;
+  --makernik-type-annotation: 500 13px/16px var(--makernik-font-annotation); --makernik-type-annotation-tracking: 0.01em;
+}
+@media (min-width: 768px) {
+  :root {
+    --makernik-type-display: 500 56px/60px var(--makernik-font-display); --makernik-type-display-tracking: -0.02em;
+    --makernik-type-h1: 500 40px/46px var(--makernik-font-display); --makernik-type-h1-tracking: -0.015em;
+    --makernik-type-h2: 500 30px/36px var(--makernik-font-display); --makernik-type-h2-tracking: -0.01em;
+    --makernik-type-h3: 500 22px/28px var(--makernik-font-display); --makernik-type-h3-tracking: 0em;
+  }
+}

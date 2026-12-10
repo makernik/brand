@@ -1,6 +1,6 @@
 # MakerNik brand
 
-The locked foundation of the MakerNik brandmark, version 1.0 (tag `v1.0-mark`).
+The locked MakerNik brandmark (v1.0, tag `v1.0-mark`) and identity system (v1.1, tag `v1.1-system`).
 
 ![makernik horizontal lockup](logo/png/horizontal-on-ivory-2400w.png)
 
@@ -54,12 +54,36 @@ Unit **u** is the mark's rhombus side.
 
 Full rules and figures: [guidelines/README.md](guidelines/README.md) and [guidelines/figures/](guidelines/figures/).
 
+## Identity system (v1.1)
+
+The system around the locked mark and wordmark, from round S1. Full rules: [guidelines/identity-system.md](guidelines/identity-system.md).
+
+- **Drafting type:** the lattice narrow single-stroke hand, as SVG artwork ([templates/drafting-hand/](templates/drafting-hand/)).
+- **Type:** one system everywhere: Space Grotesk 500 for headings, IBM Plex Sans for body and UI, Plex Mono for labels,
+  Plex Sans Condensed 500 for annotations. Fraunces is dropped from MazeMaker.
+- **Colour:** the four core brand colours plus supporting UI colours (copper-text, surfaces, interactive states,
+  status colours, MazeMaker colours), with computed contrast ratios. Light theme only: no dark mode at launch.
+- **Patterns:** jaali, star and weave families, verified in code, plus the seal emblem ([patterns/](patterns/)).
+- **Templates:** Open Graph 1200 × 630 ([templates/](templates/)).
+
+| What | Where |
+|---|---|
+| Colour tokens (JSON, CSS), core and supporting | [tokens/colors.json](tokens/colors.json), [tokens/colors.css](tokens/colors.css) |
+| Type scale (JSON, CSS) | [tokens/type-scale.json](tokens/type-scale.json), [tokens/type-scale.css](tokens/type-scale.css) |
+| IBM Plex fonts (OFL 1.1) | [fonts/ibm-plex/](fonts/ibm-plex/) |
+| Pattern tiles and seal emblem | [patterns/](patterns/) |
+| Identity system guidelines and figures | [guidelines/identity-system.md](guidelines/identity-system.md), [guidelines/figures/](guidelines/figures/) |
+| Open Graph template and drafting-hand artwork | [templates/](templates/) |
+| Change history | [CHANGELOG.md](CHANGELOG.md) |
+
 ## Fonts and licence
 
 - The wordmark is supplied as outlined vector artwork, so no font needs to be installed to use the logo.
 - [fonts/SpaceGrotesk-VariableFont_wght.ttf](fonts/SpaceGrotesk-VariableFont_wght.ttf) is the source font of the
   wordmark, unmodified, under the SIL Open Font License 1.1 ([fonts/OFL.txt](fonts/OFL.txt)).
 - [fonts/labels/](fonts/labels/) holds Space Mono Regular (OFL 1.1), used only for the labels on the guideline figures.
+- [fonts/ibm-plex/](fonts/ibm-plex/) holds IBM Plex Sans (variable), IBM Plex Sans Condensed Medium and IBM Plex Mono Regular
+  and Medium (OFL 1.1, Reserved Font Name "Plex"), the body, label and annotation faces of the identity system.
 - The MakerNik logo and brand assets are © 2026 Nik Chaphalkar, all rights reserved; they are not open source.
   See [LICENSE](LICENSE).
 
@@ -68,10 +92,12 @@ Full rules and figures: [guidelines/README.md](guidelines/README.md) and [guidel
 ```
 logo/           final master files: svg, png, small, favicon, app-icons, contact sheet
 source/         generator scripts (source/lib/ = vendored modules from rounds 3–7)
-tokens/         colour tokens (JSON, CSS)
-fonts/          Space Grotesk (+ OFL); labels/ Space Mono (+ OFL)
-guidelines/     usage rules and figures
-explorations/   contact sheets of rounds 1–10 with an index and Page links
+tokens/         colour tokens (JSON, CSS) and type scale (JSON, CSS)
+fonts/          Space Grotesk (+ OFL); labels/ Space Mono (+ OFL); ibm-plex/ IBM Plex Sans, Condensed, Mono (+ OFL)
+patterns/       verified pattern tiles (jaali, star, weave), seal emblem, verification results
+templates/      Open Graph 1200 × 630 template, drafting-hand artwork
+guidelines/     usage rules and figures (logo); identity-system.md and the system figures
+explorations/   contact sheets of rounds 1–10 and S1 with an index and Page links
 ```
 
 ## Regenerating the logo files
@@ -85,6 +111,15 @@ python source/build_final.py
 This rebuilds `logo/` (svg, png, small, favicon, app-icons, contact sheet) and `guidelines/figures/` from the
 fonts in `fonts/`. The output was checked byte for byte against the locked v1.0 package. Paths are relative to
 the repository, so it works from any checkout location and any working directory.
+
+## Regenerating the identity system
+
+```sh
+python source/system/build_system.py
+```
+
+(Same virtual environment as above.) This rebuilds `tokens/`, `patterns/`, `templates/` and the `system-*.png`
+figures in `guidelines/figures/`. It reads the locked logo SVGs in `logo/svg/` and never writes to `logo/`.
 
 ## History
 

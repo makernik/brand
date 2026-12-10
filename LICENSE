@@ -3,8 +3,8 @@ MakerNik brand assets: licence note
 1. Logo and brand assets: all rights reserved
 ----------------------------------------------
 The MakerNik logo, wordmark, app icons, favicon and all other brand assets in this
-repository (everything under logo/, guidelines/ and explorations/, and the generator
-code under source/) are (c) 2026 Nik Chaphalkar. All rights reserved.
+repository (everything under logo/, guidelines/, explorations/, patterns/ and
+templates/, the tokens under tokens/, and the generator code under source/) are (c) 2026 Nik Chaphalkar. All rights reserved.
 
 These assets are not open source. No permission is granted to copy, modify,
 redistribute or use them, except to refer to MakerNik in an accurate, non-misleading
@@ -19,9 +19,12 @@ fonts/SpaceGrotesk-VariableFont_wght.ttf
   Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
 fonts/labels/SpaceMono-Regular.ttf
   Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)
+fonts/ibm-plex/ (IBM Plex Sans variable, IBM Plex Sans Condensed Medium, IBM Plex Mono Regular and Medium)
+  Copyright (c) 2017 IBM Corp. with Reserved Font Name "Plex"
 
-Both fonts are licensed under the SIL Open Font License, Version 1.1. The full licence
-text is in fonts/OFL.txt (Space Grotesk) and fonts/labels/OFL.txt (Space Mono). The font
+All these fonts are licensed under the SIL Open Font License, Version 1.1. The full licence
+text is in fonts/OFL.txt (Space Grotesk), fonts/labels/OFL.txt (Space Mono) and
+fonts/ibm-plex/OFL.txt (IBM Plex). The font
 files are unmodified. Space Grotesk is the wordmark's source font; the wordmark itself is
 supplied as outlined vector artwork, so it does not depend on the font being installed.
 

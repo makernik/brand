@@ -1,0 +1,148 @@
+{
+  "brand": "MakerNik",
+  "version": "1.1",
+  "note": "One type system everywhere: site, app, MazeMaker (Fraunces dropped). Wordmark is outlined artwork, never live type. The drafting hand is SVG artwork for graphics; Plex Sans Condensed 500 is its live-text stand-in. No uppercase tracked micro-type.",
+  "licence": "All OFL 1.1 (fonts/ and fonts/ibm-plex/).",
+  "families": {
+    "display": {
+      "stack": "'Space Grotesk', system-ui, sans-serif",
+      "name": "Space Grotesk"
+    },
+    "text": {
+      "stack": "'IBM Plex Sans', system-ui, sans-serif",
+      "name": "IBM Plex Sans"
+    },
+    "mono": {
+      "stack": "'IBM Plex Mono', ui-monospace, monospace",
+      "name": "IBM Plex Mono"
+    },
+    "annotation": {
+      "stack": "'IBM Plex Sans Condensed', 'IBM Plex Sans', sans-serif",
+      "name": "IBM Plex Sans Condensed"
+    }
+  },
+  "breakpoint_desktop_px": 768,
+  "scale": [
+    {
+      "token": "display",
+      "family": "display",
+      "weight": 500,
+      "size_px": 56,
+      "line_px": 60,
+      "tracking_em": -0.02,
+      "mobile_size_px": 40,
+      "mobile_line_px": 44,
+      "use": "Hero headlines"
+    },
+    {
+      "token": "h1",
+      "family": "display",
+      "weight": 500,
+      "size_px": 40,
+      "line_px": 46,
+      "tracking_em": -0.015,
+      "mobile_size_px": 32,
+      "mobile_line_px": 38,
+      "use": "Page titles"
+    },
+    {
+      "token": "h2",
+      "family": "display",
+      "weight": 500,
+      "size_px": 30,
+      "line_px": 36,
+      "tracking_em": -0.01,
+      "mobile_size_px": 26,
+      "mobile_line_px": 32,
+      "use": "Section headings"
+    },
+    {
+      "token": "h3",
+      "family": "display",
+      "weight": 500,
+      "size_px": 22,
+      "line_px": 28,
+      "tracking_em": 0,
+      "mobile_size_px": 20,
+      "mobile_line_px": 26,
+      "use": "Sub-section headings, card titles"
+    },
+    {
+      "token": "body-lg",
+      "family": "text",
+      "weight": 400,
+      "size_px": 18,
+      "line_px": 28,
+      "tracking_em": 0,
+      "mobile_size_px": 18,
+      "mobile_line_px": 28,
+      "use": "Lead paragraphs"
+    },
+    {
+      "token": "body",
+      "family": "text",
+      "weight": 400,
+      "size_px": 16,
+      "line_px": 26,
+      "tracking_em": 0,
+      "mobile_size_px": 16,
+      "mobile_line_px": 26,
+      "use": "Body text"
+    },
+    {
+      "token": "small",
+      "family": "text",
+      "weight": 400,
+      "size_px": 14,
+      "line_px": 21,
+      "tracking_em": 0,
+      "mobile_size_px": 14,
+      "mobile_line_px": 21,
+      "use": "Small text, captions under photos"
+    },
+    {
+      "token": "ui",
+      "family": "text",
+      "weight": 500,
+      "size_px": 15,
+      "line_px": 20,
+      "tracking_em": 0,
+      "mobile_size_px": 15,
+      "mobile_line_px": 20,
+      "use": "Buttons, navigation, form labels"
+    },
+    {
+      "token": "label",
+      "family": "mono",
+      "weight": 400,
+      "size_px": 13,
+      "line_px": 18,
+      "tracking_em": 0.02,
+      "mobile_size_px": 13,
+      "mobile_line_px": 18,
+      "use": "Labels, data, metadata"
+    },
+    {
+      "token": "caption",
+      "family": "mono",
+      "weight": 400,
+      "size_px": 12,
+      "line_px": 16,
+      "tracking_em": 0.02,
+      "mobile_size_px": 12,
+      "mobile_line_px": 16,
+      "use": "Figure captions, fine print"
+    },
+    {
+      "token": "annotation",
+      "family": "annotation",
+      "weight": 500,
+      "size_px": 13,
+      "line_px": 16,
+      "tracking_em": 0.01,
+      "mobile_size_px": 13,
+      "mobile_line_px": 16,
+      "use": "Drawing annotations; live-text stand-in for the drafting hand"
+    }
+  ]
+}

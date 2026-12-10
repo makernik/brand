@@ -14,6 +14,12 @@ FIGURES = os.path.join(REPO, 'guidelines', 'figures')       # generated: guideli
 FONTS = os.path.join(REPO, 'fonts')
 SPACE_GROTESK = os.path.join(FONTS, 'SpaceGrotesk-VariableFont_wght.ttf')          # wordmark (outlined)
 SPACE_MONO = os.path.join(FONTS, 'labels', 'SpaceMono-Regular.ttf')               # labels on the figures only
+PLEX = os.path.join(FONTS, 'ibm-plex')                                           # IBM Plex Sans (variable), Sans Condensed Medium, Mono Regular/Medium
+
+SYSTEM = os.path.join(SOURCE, 'system')                                          # identity system generator (v1.1)
+PATTERNS = os.path.join(REPO, 'patterns')                                        # generated: pattern tiles, seal emblem, verification
+TOKENS = os.path.join(REPO, 'tokens')                                            # generated: colour and type tokens
+TEMPLATES = os.path.join(REPO, 'templates')                                      # generated: Open Graph template, drafting-hand artwork
 
 # vendored modules first; source/ after, so its high-resolution fontglyph (48 / 32 segments
 # per curve) shadows any other copy, exactly as in the original build
