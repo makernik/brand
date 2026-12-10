@@ -1,0 +1,29 @@
+MakerNik brand assets: licence note
+
+1. Logo and brand assets: all rights reserved
+----------------------------------------------
+The MakerNik logo, wordmark, app icons, favicon and all other brand assets in this
+repository (everything under logo/, guidelines/ and explorations/, and the generator
+code under source/) are (c) 2026 Nik Chaphalkar. All rights reserved.
+
+These assets are not open source. No permission is granted to copy, modify,
+redistribute or use them, except to refer to MakerNik in an accurate, non-misleading
+way (for example, linking to a MakerNik site). For any other use, ask Nik Chaphalkar
+for written permission.
+
+The repository being public does not grant a licence to the brand assets.
+
+2. Fonts: SIL Open Font License 1.1
+----------------------------------
+fonts/SpaceGrotesk-VariableFont_wght.ttf
+  Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+fonts/labels/SpaceMono-Regular.ttf
+  Copyright 2016 The Space Mono Project Authors (https://github.com/googlefonts/spacemono)
+
+Both fonts are licensed under the SIL Open Font License, Version 1.1. The full licence
+text is in fonts/OFL.txt (Space Grotesk) and fonts/labels/OFL.txt (Space Mono). The font
+files are unmodified. Space Grotesk is the wordmark's source font; the wordmark itself is
+supplied as outlined vector artwork, so it does not depend on the font being installed.
+
+The OFL applies to the font software only. It does not apply to the MakerNik logo or
+wordmark artwork.

@@ -1,0 +1,38 @@
+{
+  "brand": "MakerNik",
+  "version": "1.0",
+  "colors": [
+    {
+      "name": "Ink navy",
+      "slug": "ink-navy",
+      "css_variable": "--makernik-ink-navy",
+      "hex": "#192A3A",
+      "rgb": [25, 42, 58],
+      "role": "Primary. Default colour of the mark and wordmark; background of reversed versions, favicon and app icons."
+    },
+    {
+      "name": "Copper",
+      "slug": "copper",
+      "css_variable": "--makernik-copper",
+      "hex": "#9B6347",
+      "rgb": [155, 99, 71],
+      "role": "Accent only. Used for the mark in one approved variant (horizontal-copper-mark-on-ivory); never the default."
+    },
+    {
+      "name": "Warm ivory",
+      "slug": "warm-ivory",
+      "css_variable": "--makernik-warm-ivory",
+      "hex": "#E9E4DA",
+      "rgb": [233, 228, 218],
+      "role": "Light background and reversed foreground (ivory mark and wordmark on navy)."
+    },
+    {
+      "name": "Graphite",
+      "slug": "graphite",
+      "css_variable": "--makernik-graphite",
+      "hex": "#41464A",
+      "rgb": [65, 70, 74],
+      "role": "One-colour neutral for secondary or subdued use."
+    }
+  ]
+}

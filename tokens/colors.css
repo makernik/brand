@@ -1,0 +1,7 @@
+/* MakerNik brand colours, v1.0 */
+:root {
+  --makernik-ink-navy: #192A3A;   /* primary */
+  --makernik-copper: #9B6347;     /* accent only */
+  --makernik-warm-ivory: #E9E4DA; /* light background / reversed foreground */
+  --makernik-graphite: #41464A;   /* one-colour neutral */
+}
