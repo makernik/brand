@@ -1,0 +1,13 @@
+/* MakerNik spacing scale, v1.1.1. 4 px base.
+   Gaps within one composition are equal or one is double the other:
+   valid pairs 4/8, 8/16, 16/32, 24/48, 32/64. Never a 1.5x pair such as 16/24. */
+:root {
+  --makernik-space-1: 4px;
+  --makernik-space-2: 8px;
+  --makernik-space-3: 16px;
+  --makernik-space-4: 24px;
+  --makernik-space-5: 32px;
+  --makernik-space-6: 48px;
+  --makernik-space-7: 64px;
+  --makernik-radius: 2px;
+}

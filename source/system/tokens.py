@@ -171,3 +171,23 @@ if __name__ == '__main__':
     core, sup, P = write_colors(paths.TOKENS); write_type(paths.TOKENS)
     for e in core + sup: print(e['css_variable'], e['hex'])
     for p in P: print(f"{p['ratio']:>6} {'PASS' if p['passes'] else 'fail'} {p['need']} {p['fg']} on {p['bg']}  {p['use']}")
+
+# ---- spacing scale, v1.1.1 (approved by Nik; additive) -------------------------------------
+SPACE = [(1, 4), (2, 8), (3, 16), (4, 24), (5, 32), (6, 48), (7, 64)]
+RADIUS = 2
+def write_spacing(out):
+    scale = [dict(token=f'space-{n}', css_variable=f'--makernik-space-{n}', value_px=v, base_multiple=v//4) for n, v in SPACE]
+    doc = dict(brand='MakerNik', version='1.1.1', base_px=4, scale=scale,
+               radius=dict(token='radius', css_variable='--makernik-radius', value_px=RADIUS),
+               rules={
+                 'equal-or-double': 'Gaps within one composition are equal, or one is double the other. Valid pairs: 4/8, 8/16, 16/32, 24/48, 32/64.',
+                 'no-1.5x': 'Never put 16 next to 24, or any other pair outside the valid list, in the same composition.',
+                 'tokens-only': 'Components use token names only, never raw px or hex values.'})
+    p = os.path.join(out, 'spacing.json')
+    json.dump(doc, open(p, 'w'), indent=2, ensure_ascii=False); open(p, 'a').write('\n')
+    L = ['/* MakerNik spacing scale, v1.1.1. 4 px base.',
+         '   Gaps within one composition are equal or one is double the other:',
+         '   valid pairs 4/8, 8/16, 16/32, 24/48, 32/64. Never a 1.5x pair such as 16/24. */', ':root {']
+    for e in scale: L.append(f"  {e['css_variable']}: {e['value_px']}px;")
+    L += [f'  --makernik-radius: {RADIUS}px;', '}', '']
+    open(os.path.join(out, 'spacing.css'), 'w').write('\n'.join(L))

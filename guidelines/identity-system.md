@@ -245,6 +245,31 @@ part of v1.1.
 
 Placeholder copy throughout. No voice or tagline has been decided.
 
+## 12. Spacing (v1.1.1)
+
+Scale on a 4 px base ([../tokens/spacing.json](../tokens/spacing.json), [../tokens/spacing.css](../tokens/spacing.css)):
+
+| Token | Value |
+|---|---|
+| `--makernik-space-1` | 4 px |
+| `--makernik-space-2` | 8 px |
+| `--makernik-space-3` | 16 px |
+| `--makernik-space-4` | 24 px |
+| `--makernik-space-5` | 32 px |
+| `--makernik-space-6` | 48 px |
+| `--makernik-space-7` | 64 px |
+| `--makernik-radius` | 2 px |
+
+**Equal-or-double rule:** gaps within one composition are equal, or one is double the other. Valid pairs
+are 4/8, 8/16, 16/32, 24/48 and 32/64. Never put 16 next to 24, or any other 1.5x pair, in the same composition.
+
+Examples:
+- A card with 16 px padding (`space-3`) sits in a layout with a 32 px gap between sections (`space-5`).
+- A card with 24 px padding (`space-4`) sits in a layout with a 48 px gap between sections (`space-6`).
+- Not allowed: 16 px card padding next to a 24 px gap.
+
+Components use token names only, never raw px or hex values.
+
 ## NikHelps
 
 The lattice, the seal, the drafting hand and the functional colours can be re-weighted for a practical repair

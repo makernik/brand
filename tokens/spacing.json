@@ -1,0 +1,59 @@
+{
+  "brand": "MakerNik",
+  "version": "1.1.1",
+  "base_px": 4,
+  "scale": [
+    {
+      "token": "space-1",
+      "css_variable": "--makernik-space-1",
+      "value_px": 4,
+      "base_multiple": 1
+    },
+    {
+      "token": "space-2",
+      "css_variable": "--makernik-space-2",
+      "value_px": 8,
+      "base_multiple": 2
+    },
+    {
+      "token": "space-3",
+      "css_variable": "--makernik-space-3",
+      "value_px": 16,
+      "base_multiple": 4
+    },
+    {
+      "token": "space-4",
+      "css_variable": "--makernik-space-4",
+      "value_px": 24,
+      "base_multiple": 6
+    },
+    {
+      "token": "space-5",
+      "css_variable": "--makernik-space-5",
+      "value_px": 32,
+      "base_multiple": 8
+    },
+    {
+      "token": "space-6",
+      "css_variable": "--makernik-space-6",
+      "value_px": 48,
+      "base_multiple": 12
+    },
+    {
+      "token": "space-7",
+      "css_variable": "--makernik-space-7",
+      "value_px": 64,
+      "base_multiple": 16
+    }
+  ],
+  "radius": {
+    "token": "radius",
+    "css_variable": "--makernik-radius",
+    "value_px": 2
+  },
+  "rules": {
+    "equal-or-double": "Gaps within one composition are equal, or one is double the other. Valid pairs: 4/8, 8/16, 16/32, 24/48, 32/64.",
+    "no-1.5x": "Never put 16 next to 24, or any other pair outside the valid list, in the same composition.",
+    "tokens-only": "Components use token names only, never raw px or hex values."
+  }
+}

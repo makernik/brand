@@ -30,7 +30,7 @@ def verification():
 
 def build():
     for d in (paths.TOKENS, paths.PATTERNS, paths.TEMPLATES, FIG): os.makedirs(d, exist_ok=True)
-    tokens.write_colors(paths.TOKENS); tokens.write_type(paths.TOKENS)
+    tokens.write_colors(paths.TOKENS); tokens.write_type(paths.TOKENS); tokens.write_spacing(paths.TOKENS)
     p_svg.write_patterns(paths.PATTERNS)
     for mode in ('two-colour', 'navy', 'reversed'):
         open(os.path.join(paths.PATTERNS, f'seal-{mode}.svg'), 'w').write(p_svg.seal_svg(mode))

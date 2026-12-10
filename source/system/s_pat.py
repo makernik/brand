@@ -70,3 +70,4 @@ def verification():
         v = verify(nm, idx); out[f'{nm}-{idx}'] = v
     return out
 if __name__ == '__main__':
+    pass
