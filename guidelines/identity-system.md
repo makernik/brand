@@ -222,8 +222,9 @@ Reduced motion: show frame 8 still. Keep copper to one element per frame. Altern
 - For a project page, swap the tagline for the project title and the panel for that project's drawing.
 
 Files: [../templates/og-1200x630.svg](../templates/og-1200x630.svg) (all text outlined) and
-[../templates/og-example-1200x630.png](../templates/og-example-1200x630.png). The tagline "Digital and
-physical maker" is placeholder copy from the earlier social image.
+[../templates/og-example-1200x630.png](../templates/og-example-1200x630.png). The tagline is "Apps and
+builds from the workshop.", the current provisional MakerNik tagline (live on the site). It replaced the retired
+placeholder "Digital and physical maker" in v1.2.1.
 
 ## 9. Header and theme colour
 
@@ -304,22 +305,29 @@ Components use token names only, never raw px or hex values.
 ### Templates
 
 Files are in [../templates/social/](../templates/social/). Each has an SVG source (live text, font-family names)
-and a PNG example (text outlined). All copy is provisional placeholder text. A contact sheet of all six is
+and a PNG example (text outlined). Brand copy is provisional placeholder text. A contact sheet of all seven files is
 [../templates/social/contact-sheet.png](../templates/social/contact-sheet.png).
 
 | Template | Dimensions | Files | Safe and clear zones (px, from top-left) | Notes |
 |---|---|---|---|---|
-| LinkedIn personal | 1584 x 396 | `linkedin-personal-1584x396.svg`, `.png` | Headshot: keep 0-440 x 200-396 clear. Phone-app photo: keep 274-552 x 200-396 clear. Top 48 px clear (status bar). Content inside x 232-1352. | Positioning line top-left; lockup lower-right on a plate over the texture. Line is provisional: "Apps and builds from the workshop." Name is not on the banner (LinkedIn shows it). |
-| LinkedIn company page | 1128 x 191 | `linkedin-company-1128x191.svg`, `.png` | Page avatar: keep 0-176 x 80-191 clear. | Full horizontal lockup, line in IBM Plex Sans (graphite), navy pattern band. LinkedIn's current spec is 1512 x 256 at the same proportions; export at that size if it is needed. |
-| X header | 1500 x 500 | `x-header-1500x500.svg`, `.png` | Avatar: keep 0-400 x 300-500 clear. Key content in the central band 1500 x 360 (y 70-430), and x 232-1300 for the mobile side crop. | Full brand. Line is provisional: "Digital and physical maker". |
-| YouTube | 2560 x 1440 | `youtube-2560x1440.svg`, `.png`, `-guide.png` | Key content inside the centred 1546 x 423 safe area (x 507-2053, y 509-931). Texture may fill the canvas. | Personal, endorsed. The guide PNG overlays the safe, tablet (1855 x 423) and desktop (2560 x 423) areas. The headshot avatar does not overlap the banner, so there is no extra clear zone. |
-| Facebook personal | 851 x 315 | `facebook-personal-851x315.svg`, `.png` | Profile photo: keep 0-220 x 160-315 clear. Key content inside the central 560 px (x 145-705), which also fits the central 640 px. | Personal, endorsed. Line is provisional. |
+| LinkedIn personal | 1584 x 396 | `linkedin-personal-1584x396.svg`, `.png` | Headshot: keep 0-440 x 200-396 clear. Phone-app photo: keep 274-552 x 200-396 clear. Top 48 px clear (status bar). Content inside x 232-1352. | Positioning line top-left; lockup lower-right on a plate over the texture. Shows the placeholder "Your positioning line, one or two lines" in graphite with a "PLACEHOLDER" label. Name is not on the banner (LinkedIn shows it). |
+| LinkedIn company page (primary) | 1512 x 256 | `linkedin-company-1512x256.svg`, `.png` | Page avatar: keep 0-240 x 120-256 clear. | Full horizontal lockup, tagline "Apps and builds from the workshop." in IBM Plex Sans (graphite), navy pattern band. 1512 x 256 is LinkedIn's current Page cover upload spec. |
+| LinkedIn company page, desktop preview check | 1128 x 191 | `linkedin-company-1128x191.svg`, `.png` | Page avatar: keep 0-176 x 80-191 clear. | Same design at the desktop render size. A check only: do not upload it, because it is below the 1512 x 256 upload size. |
+| X header | 1500 x 500 | `x-header-1500x500.svg`, `.png` | Avatar: keep 0-400 x 300-500 clear. Key content in the central band 1500 x 360 (y 70-430), and x 232-1300 for the mobile side crop. | Full brand. Tagline "Apps and builds from the workshop.", set on two lines. |
+| YouTube | 2560 x 1440 | `youtube-2560x1440.svg`, `.png`, `-guide.png` | Key content inside the centred 1546 x 423 safe area (x 507-2053, y 509-931). Texture may fill the canvas. | Personal, endorsed. Shows the placeholder positioning line. The guide PNG overlays the safe, tablet (1855 x 423) and desktop (2560 x 423) areas. The headshot avatar does not overlap the banner, so there is no extra clear zone. |
+| Facebook personal | 851 x 315 | `facebook-personal-851x315.svg`, `.png` | Profile photo: keep 0-220 x 160-315 clear. Key content inside the central 560 px (x 145-705), which also fits the central 640 px. | Personal, endorsed. Shows the placeholder positioning line. |
 | GitHub social preview | 1280 x 640 | `github-social-preview-1280x640.svg`, `.png` | 48 px margin on all sides. | Full brand. Repo name and description are placeholders. |
+
+Personal headline (option A): under option A the headline on the personal templates (LinkedIn personal, YouTube,
+Facebook) is Nik's own positioning copy, not the MakerNik tagline. It is still to be decided. Until then the
+templates show "Your positioning line, one or two lines" in graphite (7.53 on ivory, AA) with a graphite
+"PLACEHOLDER" label in IBM Plex Mono. The text keeps the size and position of the final line. Remove the label
+when the real line is set. The brand templates and the Open Graph template use the MakerNik tagline.
 
 Build rules for the templates:
 - Ivory `#E9E4DA` ground, light only. Navy for the lead text, graphite for supporting lines. No copper text; copper
   is not used on these templates except in the YouTube guide overlay (`#885236`, reference only).
-- Space Grotesk 500 for the positioning line and repo name; IBM Plex Sans 400 for supporting lines; IBM Plex
+- Space Grotesk 500 for the positioning line, the X tagline and repo name; IBM Plex Sans 400 for supporting lines; IBM Plex
   Mono 500 for guide labels. All text meets WCAG AA (navy 11.56 and graphite 7.53 on ivory).
 - The lockup is the outlined horizontal lockup with the mark pointing left, never retyped.
 - The texture is the jaali tiling from [../patterns/](../patterns/): band-strong `#D4CDC0` marks on ivory

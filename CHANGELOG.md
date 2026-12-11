@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.2.1 — 2026-12-10
+
+Social template fixes after the v1.2.0 brand check. SVG sources keep live text.
+
+Changed
+- Brand templates `linkedin-company-1128x191` and `x-header-1500x500`: the retired placeholder
+  "Digital and physical maker" is replaced by the provisional tagline "Apps and builds from the workshop.".
+  On the X header the tagline is set on two lines (Space Grotesk 500, 48 px) because the longer line does not
+  fit on one line inside the safe band; the lockup moves up to y 70.
+- Open Graph template `templates/og-1200x630.svg` and `og-example-1200x630.png`: same tagline change
+  ("Apps and builds" / "from the workshop."). The guidelines note in section 8 is updated.
+- Personal templates `linkedin-personal-1584x396`, `youtube-2560x1440` (and its guide) and
+  `facebook-personal-851x315`: the headline is now the placeholder "Your positioning line, one or two lines",
+  in graphite with a graphite "PLACEHOLDER" label. Size and position are unchanged. The LinkedIn personal
+  texture starts further right (x 1040) and the Facebook texture further right (x 641) to clear the longer line.
+- `linkedin-company-1512x256` is the primary LinkedIn company cover (LinkedIn's current upload spec), laid out
+  for that canvas. `linkedin-company-1128x191` stays as a desktop preview check.
+- Contact sheet regenerated with all seven files. Guidelines section 13 and `templates/README.md` updated.
+
 ## v1.2.0 — 2026-12-10
 
 Social templates. New deliverables, nothing existing changed.

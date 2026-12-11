@@ -75,6 +75,14 @@ class Doc:
         s.body_out.append(f'<g id="{id_}" fill="{fill}">' + ''.join(lo) + '</g>')
         box = (x, top, x + wmax, base + (len(lines) - 1)*lh + F_.desc*size)
         s.content.append((id_, box)); s.pairs.append((id_, fill, bg)); return box
+    def placeholder(s, box, lsize, label_at):
+        """Marks a text block as placeholder copy: a 'PLACEHOLDER' label in IBM Plex Mono, graphite. Guide-only, removed
+        when the real line is set. The text block itself does not move."""
+        m = font('mono'); lx, ly = label_at
+        s.body_live.append(f'<g id="placeholder-label" font-family="\'IBM Plex Mono\', monospace" font-weight="500" font-size="{lsize}" fill="{GRAPHITE}"><text x="{r2(lx)}" y="{r2(ly + m.asc*lsize)}">PLACEHOLDER</text></g>')
+        s.body_out.append(f'<g id="placeholder-label" fill="{GRAPHITE}" transform="translate({r2(lx)},{r2(ly + m.asc*lsize)})">{m.outline("PLACEHOLDER", lsize)}</g>')
+        s.pairs.append(('placeholder-label', GRAPHITE, IVORY))
+        s.content.append(('placeholder-label', (lx, ly, lx + m.width('PLACEHOLDER', lsize), ly + (m.asc + m.desc)*lsize)))
     def lockup(s, id_, x, y, w):
         el, w, h = logo('horizontal', x, y, w=w, clear=False)
         s.both(f'<g id="{id_}">{el}</g>'); s.pairs.append((id_, NAVY, IVORY))
@@ -104,8 +112,8 @@ class Doc:
         # 4. content must not sit on a pattern: checked by construction in each layout (see pattern_left)
         return sorted(s.gaps)
 
-LINES = ('Apps and builds', 'from the workshop.')
-BRAND_LINE = 'Digital and physical maker'
+LINES = ('Your positioning line,', 'one or two lines')   # placeholder for Nik's own positioning line (option A), still to be decided
+BRAND_LINE = 'Apps and builds from the workshop.'   # provisional MakerNik tagline, live on the site
 
 def plate(d, id_, lb, pad, rx=2):
     x0, y0, x1, y1 = lb; d.rect(x0 - pad, y0 - pad, x1 - x0 + 2*pad, y1 - y0 + 2*pad, IVORY, rx=rx)
@@ -122,18 +130,32 @@ def personal(name, W, H, label, g, text_x, text_top, size, lh, lockup_w, plate_r
     d.pattern('texture', pat_x, 0, W - pat_x, H, BAND_STRONG, IVORY, sc)
     pb = plate(d, 'endorsement', (lx, ly, lx + lw, ly + lh_), pad); d.content.pop()   # plate itself is not a content box; the lockup is
     lb = d.lockup('endorsement', lx, ly, lw); d.content.append(('lockup', lb))
-    tb = d.text('positioning', LINES, text_x, text_top, 'sg', size, lh, NAVY, IVORY)
+    tb = d.text('positioning', LINES, text_x, text_top, 'sg', size, lh, GRAPHITE, IVORY)
+    d.ph_size, d.ph_top = size, text_top
     assert tb[2] <= pat_x - 32, f'{name}: positioning line reaches the pattern ({tb[2]:.0f} > {pat_x - 32})'
+    d.ph = dict(pad=pad)
     d.layout = dict(text=tb, lockup=lb, plate=pb, pattern_x=pat_x)
     return d
+
+def mark_placeholder(d, gap, lsize, where):
+    tb = d.layout['text']; m = font('mono'); d.gap(gap)
+    if where == 'right2':  # label to the right of the second (shorter) line, centred on it
+        w2 = font('sg').width(LINES[1], d.ph_size); lh2 = (tb[3] - tb[1])/2
+        d.placeholder(tb, lsize, (tb[0] + w2 + gap, tb[3] - lh2/2 - (m.asc + m.desc)*lsize/2)); return
+    if where == 'right':   # label to the right of the block, centred on it
+        d.placeholder(tb, lsize, (tb[2] + gap, (tb[1] + tb[3])/2 - (m.asc + m.desc)*lsize/2))
+    else:                  # label under the block, left aligned with the text
+        d.placeholder(tb, lsize, (tb[0], tb[3] + gap))
+Doc.mark_placeholder = mark_placeholder
 
 def linkedin_personal():
     W, H = 1584, 396
     # clear zones: headshot (brief) 0-440 x 200-396; phone-app photo ~274-552 x 200-386; top 48px strip (status bar / Dynamic Island)
     zones = [('headshot', (0, 200, 440, 396, 32)), ('phone photo', (274, 200, 552, 396, 24)), ('top strip', (0, 0, W, 48, 0))]
     d = personal('linkedin-personal-1584x396', W, H, 'MakerNik LinkedIn personal banner template, 1584 x 396: positioning line left, small lockup lower right',
-                    24, 232, 48, 60, 64, 272, 1352, 396 - 48, 1008, 30, zones, (232, 0, 1352, 396 - 24))
-    d.gap(48); return d   # 48: text top and plate bottom margin
+                    24, 232, 48, 60, 64, 272, 1352, 396 - 48, 1040, 30, zones, (232, 0, 1352, 396 - 24))
+    d.gap(48); d.mark_placeholder(24, 20, 'right')
+    return d   # 48: text top and plate bottom margin
 
 def youtube():
     W, H = 2560, 1440
@@ -141,15 +163,17 @@ def youtube():
     zones = []
     d = personal('youtube-2560x1440', W, H, 'MakerNik YouTube channel banner template, 2560 x 1440: positioning line left, small lockup lower right, inside the 1546 x 423 safe area',
                     32, 507 + 64, 509 + 64, 96, 104, 352, 2053 - 32, 931 - 32, 1600, 40, zones, safe)
-    d.gap(64); return d   # 64: text and lockup inset from the safe area; 32: plate padding
+    d.gap(64); d.mark_placeholder(32, 28, 'below')
+    return d   # 64: text and lockup inset from the safe area; 32: plate padding
 
 def facebook():
     W, H = 851, 315
     zones = [('profile photo', (0, 160, 220, 315, 16))]
     safe = (145, 0, 705, 315)          # inside the brief's central 640 and the stricter mobile crop (~560)
     d = personal('facebook-personal-851x315', W, H, 'MakerNik Facebook personal cover template, 851 x 315: positioning line left, small lockup lower right',
-                    16, 145, 32, 44, 52, 192, 705 + 16, 315 - 16, 601, 20, zones, safe)
-    d.gap(32); return d   # 32: text top, lockup bottom margin; 16: plate padding
+                    16, 145, 32, 44, 52, 192, 705 + 16, 315 - 16, 641, 20, zones, safe)
+    d.gap(32); d.mark_placeholder(16, 16, 'right2')
+    return d   # 32: text top, lockup bottom margin; 16: plate padding
 
 # ---- brand templates -----------------------------------------------------------------------
 def brand(name, W, H, label, g, build):
@@ -158,19 +182,26 @@ def brand(name, W, H, label, g, build):
 def navy_panel(d, id_, x, w, sc):
     d.pattern(id_, x, 0, w, d.H, IVORY, NAVY, sc)
 
-def linkedin_company():
-    W, H = 1128, 191
-    d = Doc('linkedin-company-1128x191', W, H, 'MakerNik LinkedIn company page banner template, 1128 x 191: full horizontal lockup, line, pattern band', 'brand')
-    d.zones = [('page avatar', (0, 80, 176, 191, 32))]
-    g = d.gap(16); g2 = d.gap(32)
-    lw = 448; lh_ = lw*(466.47 - 200)/(2006.61 - 200)
-    x = 176 + g2; top = 32
-    lb = d.lockup('lockup', x, top, lw); d.content.append(('lockup', lb))
-    tb = d.text('line', (BRAND_LINE,), x, lb[3] + g2, 'plex', 22, 26, GRAPHITE, IVORY)
-    px = 776
-    assert max(lb[2], tb[2]) <= px - g2
-    navy_panel(d, 'band', px, W - px, 24)
+def linkedin_company_layout(W, H, name, label, lock_x, lock_y, lock_w, g, g2, tsize, px, sc, zone):
+    """Full brand: horizontal lockup, tagline in IBM Plex Sans (graphite) under it, navy jaali band on the right."""
+    d = Doc(name, W, H, label, 'brand'); d.zones = [('page avatar', zone)]
+    d.gap(g); d.gap(g2)
+    lb = d.lockup('lockup', lock_x, lock_y, lock_w); d.content.append(('lockup', lb))
+    tb = d.text('line', (BRAND_LINE,), lock_x, lb[3] + g2, 'plex', tsize, tsize*1.2, GRAPHITE, IVORY)
+    assert max(lb[2], tb[2]) <= px - g2, (lb, tb)
+    navy_panel(d, 'band', px, W - px, sc)
     d.layout = dict(lockup=lb, text=tb); return d
+
+def linkedin_company():
+    # Primary: LinkedIn's current Page cover upload spec, 1512 x 256. Laid out for this canvas (not scaled from 1128 x 191).
+    # Avatar tile on the 1512 canvas: about x 30-227, y 128-256 (third-party measurement); keep 0-240 x 120-256 clear.
+    return linkedin_company_layout(1512, 256, 'linkedin-company-1512x256', 'MakerNik LinkedIn company page cover template, 1512 x 256: full horizontal lockup, tagline, pattern band',
+                                   240 + 48, 48, 560, 24, 48, 32, 1040, 32, (0, 120, 240, 256, 32))
+
+def linkedin_company_preview():
+    # Desktop preview check only: 1128 x 191 is the desktop render size, not the upload size.
+    return linkedin_company_layout(1128, 191, 'linkedin-company-1128x191', 'MakerNik LinkedIn company page cover, desktop preview check, 1128 x 191: full horizontal lockup, tagline, pattern band',
+                                   176 + 32, 32, 448, 16, 32, 22, 776, 24, (0, 80, 176, 191, 32))
 
 def x_header():
     W, H = 1500, 500
@@ -178,8 +209,8 @@ def x_header():
     d.zones = [('avatar', (0, 300, 400, 500, 32))]
     d.safe = (232, 70, 1300, 430)      # central 360px band (X crops up to 60px top and bottom), mobile side crop ~200px
     g = d.gap(32); g2 = d.gap(64)
-    lb = d.lockup('lockup', 232, 70 + g, 400); d.content.append(('lockup', lb))
-    tb = d.text('line', (BRAND_LINE,), 232, lb[3] + g, 'sg', 56, 64, NAVY, IVORY)
+    lb = d.lockup('lockup', 232, 70, 400); d.content.append(('lockup', lb))
+    tb = d.text('line', ('Apps and builds', 'from the workshop.'), 232, lb[3] + g, 'sg', 48, 56, NAVY, IVORY)
     px = 1124
     assert tb[2] <= px - g2, tb
     navy_panel(d, 'band', px, W - px, 32)
@@ -204,7 +235,7 @@ def github():
     navy_panel(d, 'band', px, W - px, 32)
     d.layout = dict(lockup=lb, name=nb, desc=db); return d
 
-TEMPLATES = [linkedin_personal, linkedin_company, x_header, youtube, facebook, github]
+TEMPLATES = [linkedin_personal, linkedin_company, linkedin_company_preview, x_header, youtube, facebook, github]
 
 def youtube_guide_overlay():
     W, H = 2560, 1440; m = font('mono'); o = []
@@ -216,15 +247,16 @@ def youtube_guide_overlay():
     box(507, 508.5, 2053, 931.5, 'SAFE AREA, ALL DEVICES 1546 x 423: KEY CONTENT GOES HERE', False, 508.5 - 16)
     return ''.join(o)
 
-SHEET = [('LinkedIn personal 1584 x 396', 'linkedin-personal-1584x396', 'PERSONAL, endorsed'), ('LinkedIn company page 1128 x 191', 'linkedin-company-1128x191', 'BRAND, full'),
-         ('YouTube 2560 x 1440', 'youtube-2560x1440', 'PERSONAL, endorsed'), ('X header 1500 x 500', 'x-header-1500x500', 'BRAND, full'),
-         ('Facebook personal 851 x 315', 'facebook-personal-851x315', 'PERSONAL, endorsed'), ('GitHub social preview 1280 x 640', 'github-social-preview-1280x640', 'BRAND, full')]
+SHEET = [('LinkedIn personal 1584 x 396', 'linkedin-personal-1584x396', 'PERSONAL, endorsed'), ('LinkedIn company page 1512 x 256', 'linkedin-company-1512x256', 'BRAND, full'),
+         ('LinkedIn company 1128 x 191, desktop preview check', 'linkedin-company-1128x191', 'BRAND, full'), ('X header 1500 x 500', 'x-header-1500x500', 'BRAND, full'),
+         ('YouTube 2560 x 1440', 'youtube-2560x1440', 'PERSONAL, endorsed'), ('Facebook personal 851 x 315', 'facebook-personal-851x315', 'PERSONAL, endorsed'),
+         ('GitHub social preview 1280 x 640', 'github-social-preview-1280x640', 'BRAND, full')]
 def contact_sheet(sdir):
     cw, pad, gx, lab = 960, 48, 48, 48; paper = '#F3F0EA'
     cells = []
     for title, stem, grp in SHEET:
         im = Image.open(os.path.join(sdir, stem + '.png')).convert('RGB'); im = im.resize((cw, round(im.height*cw/im.width)), Image.LANCZOS); cells.append((title, grp, im))
-    rows = [cells[i:i + 2] for i in range(0, 6, 2)]
+    rows = [cells[i:i + 2] for i in range(0, len(cells), 2)]
     rh = [max(c[2].height for c in r) + lab + gx for r in rows]
     sheet = Image.new('RGB', (pad*2 + cw*2 + gx, pad*2 + sum(rh) - gx), paper); dr = ImageDraw.Draw(sheet); y = pad
     for r, h in zip(rows, rh):

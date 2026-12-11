@@ -64,7 +64,7 @@ The system around the locked mark and wordmark, from round S1. Full rules: [guid
 - **Colour:** the four core brand colours plus supporting UI colours (copper-text, surfaces, interactive states,
   status colours, MazeMaker colours), with computed contrast ratios. Light theme only: no dark mode at launch.
 - **Patterns:** jaali, star and weave families, verified in code, plus the seal emblem ([patterns/](patterns/)).
-- **Templates:** Open Graph 1200 × 630 ([templates/](templates/)) and six social profile templates ([templates/social/](templates/social/)).
+- **Templates:** Open Graph 1200 × 630 ([templates/](templates/)) and social profile templates (seven files) ([templates/social/](templates/social/)).
 
 | What | Where |
 |---|---|
