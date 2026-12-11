@@ -270,6 +270,64 @@ Examples:
 
 Components use token names only, never raw px or hex values.
 
+## 13. Social (v1.2.0)
+
+### Architecture: option A, "endorsed"
+
+- **Personal profiles lead with Nik.** His avatar is always his headshot. The banner carries his positioning
+  line, large, with a small MakerNik lockup lower-right as an endorsement.
+- **Company and brand accounts use the full brand:** the circle mark avatar (`logo/app-icons/social-avatar-800.png`),
+  the full horizontal lockup and the pattern band.
+- **The mark alone** is only for an avatar, a favicon or a small sign-off. It is never the logo on a personal banner.
+- **Headshot and mark together** only as a byline on content Nik publishes (carousels, article covers, talk
+  slides). The headshot circle and his name go at the top; a small lockup goes at the foot as the sign-off,
+  at least 32 px apart. Never put the headshot in or over the mark, and never pair them as an avatar.
+- **Why:** LinkedIn favours people, and Nik's credibility is what MakerNik LLC sells.
+
+### Account split (current default, may change)
+
+| Account | Type | Avatar | Banner template |
+|---|---|---|---|
+| LinkedIn, Nik (profile and posts) | Personal, endorsed | Headshot | `linkedin-personal-1584x396` |
+| LinkedIn, MakerNik company page | Brand, full | Circle mark | `linkedin-company-1128x191` |
+| X | Brand, full | Circle mark | `x-header-1500x500` |
+| YouTube | Personal, endorsed | Headshot | `youtube-2560x1440` |
+| Facebook | Personal, endorsed | Headshot | `facebook-personal-851x315` |
+| GitHub `makernik` | Brand, full (display name "MakerNik") | Circle mark | `github-social-preview-1280x640` for repo previews |
+
+### Handles and names
+
+- Handle: lowercase `makernik` everywhere. If it is taken on a platform, use `makernikllc`, and use that one
+  fallback consistently on every platform.
+- In running text the name is "MakerNik". Use "MakerNik LLC" for legal use only.
+
+### Templates
+
+Files are in [../templates/social/](../templates/social/). Each has an SVG source (live text, font-family names)
+and a PNG example (text outlined). All copy is provisional placeholder text. A contact sheet of all six is
+[../templates/social/contact-sheet.png](../templates/social/contact-sheet.png).
+
+| Template | Dimensions | Files | Safe and clear zones (px, from top-left) | Notes |
+|---|---|---|---|---|
+| LinkedIn personal | 1584 x 396 | `linkedin-personal-1584x396.svg`, `.png` | Headshot: keep 0-440 x 200-396 clear. Phone-app photo: keep 274-552 x 200-396 clear. Top 48 px clear (status bar). Content inside x 232-1352. | Positioning line top-left; lockup lower-right on a plate over the texture. Line is provisional: "Apps and builds from the workshop." Name is not on the banner (LinkedIn shows it). |
+| LinkedIn company page | 1128 x 191 | `linkedin-company-1128x191.svg`, `.png` | Page avatar: keep 0-176 x 80-191 clear. | Full horizontal lockup, line in IBM Plex Sans (graphite), navy pattern band. LinkedIn's current spec is 1512 x 256 at the same proportions; export at that size if it is needed. |
+| X header | 1500 x 500 | `x-header-1500x500.svg`, `.png` | Avatar: keep 0-400 x 300-500 clear. Key content in the central band 1500 x 360 (y 70-430), and x 232-1300 for the mobile side crop. | Full brand. Line is provisional: "Digital and physical maker". |
+| YouTube | 2560 x 1440 | `youtube-2560x1440.svg`, `.png`, `-guide.png` | Key content inside the centred 1546 x 423 safe area (x 507-2053, y 509-931). Texture may fill the canvas. | Personal, endorsed. The guide PNG overlays the safe, tablet (1855 x 423) and desktop (2560 x 423) areas. The headshot avatar does not overlap the banner, so there is no extra clear zone. |
+| Facebook personal | 851 x 315 | `facebook-personal-851x315.svg`, `.png` | Profile photo: keep 0-220 x 160-315 clear. Key content inside the central 560 px (x 145-705), which also fits the central 640 px. | Personal, endorsed. Line is provisional. |
+| GitHub social preview | 1280 x 640 | `github-social-preview-1280x640.svg`, `.png` | 48 px margin on all sides. | Full brand. Repo name and description are placeholders. |
+
+Build rules for the templates:
+- Ivory `#E9E4DA` ground, light only. Navy for the lead text, graphite for supporting lines. No copper text; copper
+  is not used on these templates except in the YouTube guide overlay (`#885236`, reference only).
+- Space Grotesk 500 for the positioning line and repo name; IBM Plex Sans 400 for supporting lines; IBM Plex
+  Mono 500 for guide labels. All text meets WCAG AA (navy 11.56 and graphite 7.53 on ivory).
+- The lockup is the outlined horizontal lockup with the mark pointing left, never retyped.
+- The texture is the jaali tiling from [../patterns/](../patterns/): band-strong `#D4CDC0` marks on ivory
+  on personal templates (low contrast, never behind text); ivory marks on navy on brand templates.
+- Spacing uses the 4/8/16/24/32/48/64 scale, with at most two gap values per template (g and 2g). Radius is 2 px.
+- Platform crop and overlap figures are approximations: LinkedIn publishes only the sizes, and the zones above
+  come from live measurements and third-party guides, taken conservatively. Check on a phone after uploading.
+
 ## NikHelps
 
 The lattice, the seal, the drafting hand and the functional colours can be re-weighted for a practical repair

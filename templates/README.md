@@ -1,4 +1,4 @@
-# Templates (v1.1)
+# Templates (v1.2)
 
 ## Open Graph, 1200 × 630
 
@@ -16,3 +16,23 @@ Spec: [../guidelines/identity-system.md](../guidelines/identity-system.md#8-open
 version (large engraving and signage). Each has a specimen sheet and one SVG per glyph (lowercase, figures,
 symbols), x-height 100 units, baseline at y = 140. Transparent background, navy strokes.
 The hand is artwork, not a font; for live text use IBM Plex Sans Condensed 500.
+
+## Social profile templates
+
+[social/](social/): six banner and preview templates, with a [contact sheet](social/contact-sheet.png).
+Spec and zones: [../guidelines/identity-system.md](../guidelines/identity-system.md#13-social-v120).
+
+| Template | Size | Kind |
+|---|---|---|
+| `linkedin-personal-1584x396` | 1584 x 396 | Personal, endorsed |
+| `linkedin-company-1128x191` | 1128 x 191 | Brand, full |
+| `x-header-1500x500` | 1500 x 500 | Brand, full |
+| `youtube-2560x1440` (+ `-guide.png`) | 2560 x 1440 | Personal, endorsed |
+| `facebook-personal-851x315` | 851 x 315 | Personal, endorsed |
+| `github-social-preview-1280x640` | 1280 x 640 | Brand, full |
+
+- Each `.svg` is the editable source: the lockup and texture are vector outlines, and the text is live
+  (`font-family` Space Grotesk 500, IBM Plex Sans 400). Install the fonts from [../fonts/](../fonts/) to open it
+  correctly. Edit the text, or regenerate with `python source/system/build_system.py`.
+- Each `.png` is the example render, with all text outlined so it does not depend on installed fonts.
+- All copy is provisional placeholder text.

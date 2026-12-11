@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.dirname(HERE))
 import paths
 from common import *
-import tokens, p_svg, templates
+import tokens, p_svg, templates, social
 import s_draft, s_type, s_color, s_pat, tech, story, s_ui, s_app
 from story import verify_seal
 
@@ -41,6 +41,7 @@ def build():
                    tilings=v, rectangular_tiles=tiles),
               open(os.path.join(paths.PATTERNS, 'verification.json'), 'w'), indent=2, default=list)
     templates.build(paths.TEMPLATES)
+    social.build(os.path.join(paths.TEMPLATES, 'social'))
     figs = {
         'system-drafting-hand': s_draft.sheet(), 'system-drafting-legibility': s_draft.legibility(), 'system-type': s_type.sheet(),
         'system-colour': s_color.palette_sheet(), 'system-seal': s_color.two_colour(), 'system-pattern-family': s_pat.family(),

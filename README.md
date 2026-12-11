@@ -64,7 +64,7 @@ The system around the locked mark and wordmark, from round S1. Full rules: [guid
 - **Colour:** the four core brand colours plus supporting UI colours (copper-text, surfaces, interactive states,
   status colours, MazeMaker colours), with computed contrast ratios. Light theme only: no dark mode at launch.
 - **Patterns:** jaali, star and weave families, verified in code, plus the seal emblem ([patterns/](patterns/)).
-- **Templates:** Open Graph 1200 × 630 ([templates/](templates/)).
+- **Templates:** Open Graph 1200 × 630 ([templates/](templates/)) and six social profile templates ([templates/social/](templates/social/)).
 
 | What | Where |
 |---|---|
@@ -74,6 +74,7 @@ The system around the locked mark and wordmark, from round S1. Full rules: [guid
 | Pattern tiles and seal emblem | [patterns/](patterns/) |
 | Identity system guidelines and figures | [guidelines/identity-system.md](guidelines/identity-system.md), [guidelines/figures/](guidelines/figures/) |
 | Open Graph template and drafting-hand artwork | [templates/](templates/) |
+| Social profile templates (LinkedIn, X, YouTube, Facebook, GitHub) | [templates/social/](templates/social/) |
 | Change history | [CHANGELOG.md](CHANGELOG.md) |
 
 ## Fonts and licence
@@ -95,7 +96,7 @@ source/         generator scripts (source/lib/ = vendored modules from rounds 3�
 tokens/         colour tokens (JSON, CSS) and type scale (JSON, CSS)
 fonts/          Space Grotesk (+ OFL); labels/ Space Mono (+ OFL); ibm-plex/ IBM Plex Sans, Condensed, Mono (+ OFL)
 patterns/       verified pattern tiles (jaali, star, weave), seal emblem, verification results
-templates/      Open Graph 1200 × 630 template, drafting-hand artwork
+templates/      Open Graph 1200 × 630 template, social profile templates (templates/social/), drafting-hand artwork
 guidelines/     usage rules and figures (logo); identity-system.md and the system figures
 explorations/   contact sheets of rounds 1–10 and S1 with an index and Page links
 ```
