@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.2.2 — 2026-12-10
+
+Small patch. Nothing else changed.
+
+Changed
+- `guidelines/figures/system-applications.png`: the website hero and the business card back now say
+  "Apps and builds from the workshop." instead of the retired placeholder "Digital and physical maker".
+  Changed in the generator, `source/system/s_app.py`. In the hero the headline is 52 px (was 60 px) and the
+  second line moves up from y 258 to y 250, so the longer line clears the kit panel and its 60° label.
+  The business card line is unchanged in size and position.
+
 ## v1.2.1 — 2026-12-10
 
 Social template fixes after the v1.2.0 brand check. SVG sources keep live text.

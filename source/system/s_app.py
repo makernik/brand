@@ -49,7 +49,8 @@ def hero():
     im.paste(svg2im(star), (880, 81))
     kp = kit_panel('lattice', 424, 560).crop((0, 0, 424, 420)); im.paste(kp, (450, 150))
     d.line((0, 80, W, 80), fill='#D0CEC7')
-    d.text((48, 190), 'Digital and', font=SG(60), fill=NAVY); d.text((48, 258), 'physical maker', font=SG(60), fill=NAVY)
+    # v1.2.2: provisional tagline; 52 px (was 60) so the longer second line clears the kit panel, which starts at x 450
+    d.text((48, 190), 'Apps and builds', font=SG(52), fill=NAVY); d.text((48, 250), 'from the workshop.', font=SG(52), fill=NAVY)
     y = 350
     for line in ['Furniture, tools and software, drawn on one', '60° lattice and built to be measured.']:
         d.text((50, y), line, font=PLEX(19), fill=GRAPHITE); y += 30
@@ -72,7 +73,7 @@ def card():
     back = Image.new('RGB', (W, H), IVORY); d = ImageDraw.Draw(back)
     s3, lw3, lh3 = logo('horizontal', 0, 0, w=300)
     back.paste(svg2im(f'<svg xmlns="http://www.w3.org/2000/svg" width="300" height="{int(lh3)+1}"><rect width="100%" height="100%" fill="{IVORY}"/>{s3}</svg>'), (36, 36))
-    d.text((52, 230), 'Nik Chaphalkar', font=SG(28), fill=NAVY); d.text((52, 270), 'Digital and physical maker', font=PLEX(17), fill=GRAPHITE)
+    d.text((52, 230), 'Nik Chaphalkar', font=SG(28), fill=NAVY); d.text((52, 270), 'Apps and builds from the workshop.', font=PLEX(17), fill=GRAPHITE)
     d.text((52, 320), 'hello.makernik.com', font=PLEX(17, 500), fill='#885236')
     t = svg2im(f'<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300"><rect width="200" height="300" fill="{IVORY}"/>' +
                f'<line x1="180" y1="20" x2="180" y2="280" stroke="{GRAPHITE}" stroke-width="1"/><line x1="174" y1="20" x2="186" y2="20" stroke="{GRAPHITE}"/><line x1="174" y1="280" x2="186" y2="280" stroke="{GRAPHITE}"/>'
