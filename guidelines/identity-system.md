@@ -135,16 +135,22 @@ Tokens: [../tokens/colors.json](../tokens/colors.json), [../tokens/colors.css](.
 - **Flat copper `#9B6347`**: large text only (24 px regular or 19 px bold and up), underlines, focus rings,
   and icons or accents at 16 px or larger. Never body or link text (3.88:1 on ivory), never on navy (2.98:1).
 - **Copper-text `#885236`**: links and any small copper-coloured text (5.01:1 on ivory).
-- **Copper-light `#C5896C`**: copper accents on navy grounds, such as the copper mark of the reversed seal (5.00:1).
+- **Copper-light `#C5896C`**: copper accents on navy grounds generally (5.00:1 on navy). Never on ivory.
 - Copper stays an accent: one copper element per view where possible.
 
-### Two-colour mark: the seal
+### Seal (retired as an emblem)
 
-![Seal](figures/system-seal.png)
+![Seal only inside the jaali pattern](figures/system-seal.png)
 
-The mark itself stays one colour. The two-colour emblem is the **seal**: three marks at 0°, 120° and 240°
-close a hexagon around a hexagonal void, and one mark is copper. Use it for stamps, badges and card fronts.
-The split-stroke and counter options from S1 are not used. Files: [../patterns/](../patterns/).
+The **seal** is three marks at 0°, 120° and 240° closing a hexagon around a hexagonal void. It is retired as a
+standalone emblem (v1.3.0) because it is too close to an existing hexagonal mark in our market. It is kept as a
+reference idea only; the old files are in [../explorations/reference/seal/](../explorations/reference/seal/).
+The Long Arm mark and the wordmark are unchanged, and the mark stays one colour.
+
+- **OK:** as the repeating unit inside the patterns (the jaali is built from seals).
+- **OK:** as a passing step mid-animation, which does not hold (see section 7).
+- **Never:** an avatar, badge, sticker, stamp, favicon, app icon or standalone graphic.
+- **Never:** a held frame or an end frame.
 
 ## 4. Interactive states (light)
 
@@ -200,9 +206,9 @@ Construction to tessellation, eight frames, about 7 s:
 | 2 | Lattice lines and construction points draw out from the mark | 0.6–1.4 s |
 | 3 | Dimensions extend: 1.98u, 2.612u, 60° | 1.4–2.2 s |
 | 4 | The mark splits into its 6 cells; one rhombus (u) lights in copper | 2.2–3.0 s |
-| 5 | Two more marks rotate in and close the seal | 3.0–3.8 s |
-| 6 | The seal repeats outward into the jaali | 3.8–5.0 s |
-| 7 | A larger star of seals emerges; the rest of the field fades | 5.0–6.2 s |
+| 5 | Two more marks rotate in and close the seal. The seal does not hold: it closes and immediately continues outward into the jaali, with no pause | 3.0–3.6 s |
+| 6 | Without a pause, the seal repeats outward into the jaali | 3.6–5.0 s |
+| 7 | A larger star of seals emerges within the jaali field; the rest of the field fades | 5.0–6.2 s |
 | 8 | The field clears and the horizontal lockup resolves | 6.2–7.0 s |
 
 Reduced motion: show frame 8 still. Keep copper to one element per frame. Alternatives: assembly (loaders,

@@ -19,7 +19,7 @@ CORE = [
 # supporting UI colours: (group, name, value, role)
 SUPPORT = [
     ('copper', 'copper-text', COPPER_TEXT, 'Links and small copper-coloured text on ivory, paper or band (AA).'),
-    ('copper', 'copper-light', COPPER_LIGHT, 'Copper accent on navy grounds only, e.g. the copper mark of the reversed seal (5.00:1 on navy). Never on ivory.'),
+    ('copper', 'copper-light', COPPER_LIGHT, 'Copper accents on navy grounds only (5.00:1 on navy). Never on ivory.'),
     ('copper', 'copper-tint', mix(IVORY, COPPER, 0.22), 'Pale copper wash for highlights and selection backgrounds; decorative only.'),
     ('surface', 'bg', IVORY, 'Page background (warm ivory, core).'),
     ('surface', 'raised', PAPER, 'Cards, panels, MazeMaker field (paper).'),

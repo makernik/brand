@@ -17,7 +17,8 @@ SPACE_MONO = os.path.join(FONTS, 'labels', 'SpaceMono-Regular.ttf')             
 PLEX = os.path.join(FONTS, 'ibm-plex')                                           # IBM Plex Sans (variable), Sans Condensed Medium, Mono Regular/Medium
 
 SYSTEM = os.path.join(SOURCE, 'system')                                          # identity system generator (v1.1)
-PATTERNS = os.path.join(REPO, 'patterns')                                        # generated: pattern tiles, seal emblem, verification
+PATTERNS = os.path.join(REPO, 'patterns')                                        # generated: pattern tiles, verification
+SEAL_REF = os.path.join(REPO, 'explorations', 'reference', 'seal')               # generated: seal files, reference only (v1.3.0)
 TOKENS = os.path.join(REPO, 'tokens')                                            # generated: colour and type tokens
 TEMPLATES = os.path.join(REPO, 'templates')                                      # generated: Open Graph template, drafting-hand artwork
 

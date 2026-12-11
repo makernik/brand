@@ -1,5 +1,27 @@
 # Changelog
 
+## v1.3.0 — 2026-12-10
+
+Seal retired as standalone emblem; files moved to reference. The Long Arm mark and the wordmark are unchanged.
+
+Moved (reference only)
+- `patterns/seal-navy.svg`, `patterns/seal-reversed.svg`, `patterns/seal-two-colour.svg` and the former
+  guidelines figure `guidelines/figures/system-seal.png` moved to `explorations/reference/seal/`, with a
+  README stating that they are reference only, why, and the date. The generators still build them, now at
+  the new location (`source/paths.py`: `SEAL_REF`).
+
+Changed
+- `guidelines/identity-system.md`: "Two-colour mark: the seal" is now "Seal (retired as an emblem)" with a
+  do and don't list. The copper-light note now refers to copper accents on navy generally (token unchanged).
+  Animation table, steps 5–7: the seal closes and immediately continues outward into the jaali with no
+  pause; the sequence still ends on the lockup.
+- `guidelines/figures/system-seal.png`: new figure showing the seal only as the repeating unit inside the
+  jaali, labelled.
+- `guidelines/figures/system-storyboard.png`: frame 5 and 6 labels say the seal does not hold.
+- `patterns/README.md`, `README.md`, `patterns/verification.json` (one label) and `tokens/colors.json`
+  (copper-light role): seal no longer described as an emblem.
+- Pattern files themselves are unchanged.
+
 ## v1.2.2 — 2026-12-10
 
 Small patch. Nothing else changed.

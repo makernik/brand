@@ -88,7 +88,7 @@ def frame_lockup():
     return svg2im(f'<svg xmlns="http://www.w3.org/2000/svg" width="{FW}" height="{FH}"><rect width="{FW}" height="{FH}" fill="{IVORY}"/>{s}</svg>')
 def storyboard():
     frames = [(frame_mark(1), '1 · the mark appears'), (frame_mark(2), '2 · lattice lines and points emerge'), (frame_mark(3), '3 · dimensions extend'), (frame_mark(4), '4 · relationships: 6 cells, rhombus u'),
-              (frame_seal(), '5 · three marks close a hexagon'), (frame_seal(field=1), '6 · the seal repeats into the jaali'), (frame_seal(field=2, star=True, S=10), '7 · a larger star emerges'), (frame_lockup(), '8 · resolves to the lockup')]
+              (frame_seal(), '5 · the seal closes, no hold'), (frame_seal(field=1), '6 · continues into the jaali'), (frame_seal(field=2, star=True, S=10), '7 · a larger star emerges'), (frame_lockup(), '8 · resolves to the lockup')]
     ims = [titled(f, t, bar=GRAPHITE, h=22) for f, t in frames]
     return vstack([hstack(ims[:4], 12, 'white'), hstack(ims[4:], 12, 'white')], 12, 'white')
 # ---- alternative strips

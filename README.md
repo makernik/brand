@@ -63,7 +63,7 @@ The system around the locked mark and wordmark, from round S1. Full rules: [guid
   Plex Sans Condensed 500 for annotations. Fraunces is dropped from MazeMaker.
 - **Colour:** the four core brand colours plus supporting UI colours (copper-text, surfaces, interactive states,
   status colours, MazeMaker colours), with computed contrast ratios. Light theme only: no dark mode at launch.
-- **Patterns:** jaali, star and weave families, verified in code, plus the seal emblem ([patterns/](patterns/)).
+- **Patterns:** jaali, star and weave families, verified in code ([patterns/](patterns/)). The seal is retired as a standalone emblem and kept as reference only ([explorations/reference/seal/](explorations/reference/seal/)).
 - **Templates:** Open Graph 1200 × 630 ([templates/](templates/)) and social profile templates (seven files) ([templates/social/](templates/social/)).
 
 | What | Where |
@@ -71,7 +71,8 @@ The system around the locked mark and wordmark, from round S1. Full rules: [guid
 | Colour tokens (JSON, CSS), core and supporting | [tokens/colors.json](tokens/colors.json), [tokens/colors.css](tokens/colors.css) |
 | Type scale (JSON, CSS) | [tokens/type-scale.json](tokens/type-scale.json), [tokens/type-scale.css](tokens/type-scale.css) |
 | IBM Plex fonts (OFL 1.1) | [fonts/ibm-plex/](fonts/ibm-plex/) |
-| Pattern tiles and seal emblem | [patterns/](patterns/) |
+| Pattern tiles | [patterns/](patterns/) |
+| Seal files, reference only (retired as an emblem) | [explorations/reference/seal/](explorations/reference/seal/) |
 | Identity system guidelines and figures | [guidelines/identity-system.md](guidelines/identity-system.md), [guidelines/figures/](guidelines/figures/) |
 | Open Graph template and drafting-hand artwork | [templates/](templates/) |
 | Social profile templates (LinkedIn, X, YouTube, Facebook, GitHub) | [templates/social/](templates/social/) |
@@ -95,7 +96,8 @@ logo/           final master files: svg, png, small, favicon, app-icons, contact
 source/         generator scripts (source/lib/ = vendored modules from rounds 3–7)
 tokens/         colour tokens (JSON, CSS) and type scale (JSON, CSS)
 fonts/          Space Grotesk (+ OFL); labels/ Space Mono (+ OFL); ibm-plex/ IBM Plex Sans, Condensed, Mono (+ OFL)
-patterns/       verified pattern tiles (jaali, star, weave), seal emblem, verification results
+patterns/       verified pattern tiles (jaali, star, weave), verification results
+explorations/reference/seal/  seal files, reference only (retired as a standalone emblem)
 templates/      Open Graph 1200 × 630 template, social profile templates (templates/social/), drafting-hand artwork
 guidelines/     usage rules and figures (logo); identity-system.md and the system figures
 explorations/   contact sheets of rounds 1–10 and S1 with an index and Page links

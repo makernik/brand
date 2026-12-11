@@ -90,3 +90,27 @@ def two_colour():
     return hstack(cols, 14, 'white')
 if __name__ == '__main__':
     palette_sheet().save('/tmp/s1_pal.png'); two_colour().save('/tmp/s1_two.png')
+
+def seal_in_pattern():
+    """v1.3.0 figure: the seal shown only as the repeating unit inside the jaali, with one unit outlined."""
+    from story import seal_field, to_svg
+    from shapely.ops import unary_union
+    W, H, S = 900, 420, 30
+    pieces = seal_field()
+    items = [(g.buffer(-0.06, join_style=2), NAVY, None, 0) for g, kind, k, mn in pieces if kind != 'H']
+    base = svg2im(''.join(to_svg(items, W, H, 0.6, 0.3, S, bg=IVORY)) + '</svg>')
+    unit = unary_union([g for g, kind, k, mn in pieces if mn == (0, 0)])
+    ring = unit.buffer(0.2, join_style=2).difference(unit.buffer(0.08, join_style=2))
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}">']
+    for q in ([ring] if ring.geom_type == 'Polygon' else list(ring.geoms)):
+        d = ''
+        for r in [q.exterior] + list(q.interiors):
+            d += 'M' + ' L'.join(f'{W/2 + (x - 0.6)*S:.1f},{H/2 - (y - 0.3)*S:.1f}' for x, y in list(r.coords)[:-1]) + 'Z'
+        o.append(f'<path d="{d}" fill="{COPPER}" fill-rule="evenodd"/>')
+    o.append('</svg>')
+    ov = Image.open(io.BytesIO(cairosvg.svg2png(bytestring=''.join(o).encode()))).convert('RGBA')
+    base = base.convert('RGBA'); base.alpha_composite(ov); base = base.convert('RGB')
+    d = ImageDraw.Draw(base)
+    d.rectangle((16, H - 44, W - 16, H - 12), fill=IVORY)
+    d.text((24, H - 38), 'outlined in copper: one seal (3 marks + hexagon void), the repeating unit of the jaali', font=PMONO(14), fill=GRAPHITE)
+    return titled(base, 'SEAL: ONLY AS THE REPEATING UNIT INSIDE THE JAALI PATTERN (retired as a standalone emblem, v1.3.0)', h=24)

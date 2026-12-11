@@ -1,4 +1,4 @@
-# MakerNik patterns and the seal emblem (v1.1)
+# MakerNik patterns (v1.3.0)
 
 All patterns are built from Long Arm's 60° lattice. Without its optical tweaks, Long Arm is a hexiamond:
 six cells of the triangular lattice whose side is **u**. The pattern files use that pure lattice mark, so
@@ -25,15 +25,14 @@ Every file is an SVG `<pattern>` tile repeated over a 4 × 3 swatch; the tile si
 
 Recommendation: **jaali** for everyday repeats, **star** for large compositions, **weave** for dense textures.
 
-Seal emblem (a supporting element, not a second logo; the mark in the lockup stays one colour):
+## Seal (retired as an emblem, v1.3.0)
 
-| File | What |
-|---|---|
-| [seal-two-colour.svg](seal-two-colour.svg) | Left mark copper, the other two navy; transparent background |
-| [seal-navy.svg](seal-navy.svg) | One colour, navy; transparent background |
-| [seal-reversed.svg](seal-reversed.svg) | On navy: left mark copper-light `#C5896C`, the other two ivory |
-
-Use the two-colour files on ivory or other light grounds. On navy, use the reversed file.
+The seal is the repeating unit of the jaali: three marks at 0°, 120° and 240° closing a hexagon around a
+hexagonal void. As a standalone emblem it is retired, because it is too close to an existing hexagonal mark in
+our market. The former seal files (`seal-two-colour.svg`, `seal-navy.svg`, `seal-reversed.svg`) are reference
+only and now live in [../explorations/reference/seal/](../explorations/reference/seal/). The seal may still
+appear inside the jaali patterns and as a passing step mid-animation; never as an avatar, badge, sticker,
+stamp, favicon, app icon, standalone graphic, or a held or end frame.
 
 ## How the seal is built
 
@@ -65,6 +64,6 @@ mean pixel difference is at most 0.2 (on a 0–255 scale), which is raster round
 | jaali rings | 126 | 18 marks + 3 hexagons | p3 | 0 / 0 | pass |
 | star | 72 | 6 marks + 18 rhombi | p6 | 0 / 0 | pass |
 | star rosette | 72 | 6 marks + 18 rhombi | p6 | 0 / 0 | pass |
-| seal (emblem) | 24 | 3 marks + 1 hexagon | translations | 0 / 0 | pass |
+| seal (jaali repeating unit) | 24 | 3 marks + 1 hexagon | translations | 0 / 0 | pass |
 
 Regenerate with `python source/system/build_system.py` from the repository root.
