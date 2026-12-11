@@ -113,7 +113,7 @@ class Doc:
         return sorted(s.gaps)
 
 LINES = ('Your positioning line,', 'one or two lines')   # placeholder for Nik's own positioning line (option A), still to be decided
-BRAND_LINE = 'Apps and builds from the workshop.'   # provisional MakerNik tagline, live on the site
+BRAND_LINE = 'Tech and business puzzles, solved'   # MakerNik tagline (final, picked by Nik)
 
 def plate(d, id_, lb, pad, rx=2):
     x0, y0, x1, y1 = lb; d.rect(x0 - pad, y0 - pad, x1 - x0 + 2*pad, y1 - y0 + 2*pad, IVORY, rx=rx)
@@ -210,7 +210,7 @@ def x_header():
     d.safe = (232, 70, 1300, 430)      # central 360px band (X crops up to 60px top and bottom), mobile side crop ~200px
     g = d.gap(32); g2 = d.gap(64)
     lb = d.lockup('lockup', 232, 70, 400); d.content.append(('lockup', lb))
-    tb = d.text('line', ('Apps and builds', 'from the workshop.'), 232, lb[3] + g, 'sg', 48, 56, NAVY, IVORY)
+    tb = d.text('line', ('Tech and business', 'puzzles, solved'), 232, lb[3] + g, 'sg', 48, 56, NAVY, IVORY)
     px = 1124
     assert tb[2] <= px - g2, tb
     navy_panel(d, 'band', px, W - px, 32)

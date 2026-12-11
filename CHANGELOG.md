@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.3.1 — 2026-12-11
+
+Final MakerNik tagline: "Tech and business puzzles, solved" (picked by Nik). It replaces the provisional
+"Apps and builds from the workshop." everywhere.
+
+Changed
+- Open Graph template `templates/og-1200x630.svg` and `og-example-1200x630.png`: "Tech and business" /
+  "puzzles, solved", same size and position.
+- LinkedIn company covers `linkedin-company-1512x256` and `linkedin-company-1128x191`, and the X header
+  `x-header-1500x500` (two lines: "Tech and business" / "puzzles, solved"). No size changes; the new line
+  is shorter than the old one.
+- `guidelines/figures/system-applications.png`: website hero and business card back. Hero stays at 52 px.
+- Guideline notes (`guidelines/identity-system.md` sections 8 and 13) and `templates/README.md` now name
+  the final tagline and no longer call it provisional.
+- Social contact sheet regenerated.
+- Personal templates keep the "Your positioning line, one or two lines" placeholder, unchanged.
+
 ## v1.3.0 — 2026-12-10
 
 Seal retired as standalone emblem; files moved to reference. The Long Arm mark and the wordmark are unchanged.

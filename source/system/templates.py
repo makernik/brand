@@ -24,7 +24,7 @@ def sg_outlines(text, size, weight=500):
         x += hm[g][0]
     return ''.join(ds), x*sc
 
-def og_svg(line1='Apps and builds', line2='from the workshop.', address='hello.makernik.com'):
+def og_svg(line1='Tech and business', line2='puzzles, solved', address='hello.makernik.com'):
     W, H = 1200, 630
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="MakerNik: {line1} {line2}">',
          '<title>MakerNik Open Graph template, 1200 x 630</title>',

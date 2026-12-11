@@ -36,7 +36,6 @@ Spec and zones: [../guidelines/identity-system.md](../guidelines/identity-system
   (`font-family` Space Grotesk 500, IBM Plex Sans 400). Install the fonts from [../fonts/](../fonts/) to open it
   correctly. Edit the text, or regenerate with `python source/system/build_system.py`.
 - Each `.png` is the example render, with all text outlined so it does not depend on installed fonts.
-- Brand templates (LinkedIn company, X header) carry the provisional MakerNik tagline "Apps and builds from
-  the workshop.". The GitHub preview carries a placeholder repo name and description.
+- Brand templates (LinkedIn company, X header) carry the final MakerNik tagline "Tech and business puzzles, solved". The GitHub preview carries a placeholder repo name and description.
 - Personal templates (LinkedIn personal, YouTube, Facebook) show "Your positioning line, one or two lines" with a
   "PLACEHOLDER" label: Nik's own positioning line under option A, still to be decided.
